@@ -42,11 +42,38 @@
                 </div>
             </div>
 
+            <!-- Table of Contents Quick Links -->
+            <div class="p-4 mb-5 rounded-4 bg-body-tertiary border">
+                <h6 class="fw-bold text-dark mb-3"><i class="bi bi-list-nested me-2 text-primary"></i> Table of Contents</h6>
+                <div class="row g-2 small">
+                    <div class="col-md-6">
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><a href="#introduction" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 1. Introduction: Why Efficiency Matters</a></li>
+                            <li class="mb-2"><a href="#what-are-tokens" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 2. What Are Tokens & Context Windows?</a></li>
+                            <li class="mb-2"><a href="#where-tokens-are-wasted" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 3. Where Coding Agents Waste Tokens</a></li>
+                            <li class="mb-2"><a href="#12-optimization-strategies" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 4. 12 Practical Optimization Strategies</a></li>
+                            <li class="mb-2"><a href="#context-vs-prompt-engineering" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 5. Context vs. Prompt Engineering</a></li>
+                            <li class="mb-2"><a href="#repository-design" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 6. Repository Design for AI Agents</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><a href="#model-selection-strategy" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 7. Choosing the Right Model for Each Task</a></li>
+                            <li class="mb-2"><a href="#common-mistakes" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 8. Common Mistakes That Increase Costs</a></li>
+                            <li class="mb-2"><a href="#workflow-comparison" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 9. Workflow: Token-Heavy vs. Efficient</a></li>
+                            <li class="mb-2"><a href="#checklist" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 10. Pre-Session Best Practices Checklist</a></li>
+                            <li class="mb-2"><a href="#faq" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 11. Frequently Asked Questions (FAQ)</a></li>
+                            <li class="mb-2"><a href="#conclusion" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 12. Conclusion & Next Steps</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
             <!-- Article Body -->
             <article class="blog-content fs-5 leading-relaxed text-dark">
                 
                 <!-- Introduction -->
-                <section class="mb-5">
+                <section id="introduction" class="mb-5">
                     <h2 class="fw-bold mb-3 fs-2 text-dark">Introduction</h2>
                     <p class="lead">
                         AI coding agents like Claude Code, Cursor, AGY, and GitHub Copilot Workspace have fundamentally transformed software development. Instead of simply generating static code snippets, modern autonomous agents read entire file trees, execute terminal commands, run test suites, inspect git diffs, and refactor complex multi-file codebases in real time.
@@ -69,7 +96,7 @@
                 </section>
 
                 <!-- What Are Tokens and Why Should Developers Care? -->
-                <section class="mb-5">
+                <section id="what-are-tokens" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">What Are Tokens and Why Should Developers Care?</h2>
                     <p>
                         Before optimizing, it helps to understand what a token represents to a Large Language Model (LLM). A token is the foundational chunk of text processed by AI models. In standard English prose, <strong>1 token is roughly 4 characters or 0.75 words</strong>. However, in programming code, tokens are consumed much faster due to special symbols, indentation spaces, JSON brackets, and variable naming conventions.
@@ -116,7 +143,7 @@
                 </section>
 
                 <!-- Where Coding Agents Waste Tokens -->
-                <section class="mb-5">
+                <section id="where-tokens-are-wasted" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Where Coding Agents Waste Tokens</h2>
                     <p>
                         Pinpointing token leaks is essential for building efficient developer habits. The primary sources of token waste in agentic coding include:
@@ -196,7 +223,7 @@
                 </section>
 
                 <!-- 12 Practical Ways to Optimize Token Usage -->
-                <section class="mb-5">
+                <section id="12-optimization-strategies" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-4 fs-2 text-dark">12 Practical Ways to Optimize Token Usage</h2>
 
                     <div class="row g-4">
@@ -333,7 +360,7 @@
                 </section>
 
                 <!-- Context Engineering Beats Prompt Engineering -->
-                <section class="mb-5">
+                <section id="context-vs-prompt-engineering" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Context Engineering Beats Prompt Engineering</h2>
                     <p>
                         In early LLM development, emphasis was placed on "Prompt Engineering"—tuning wording to get better results. However, for autonomous AI coding agents, <strong>Context Engineering</strong> is vastly more important.
@@ -356,7 +383,7 @@
                 </section>
 
                 <!-- Repository Design for Token-Efficient Agents -->
-                <section class="mb-5">
+                <section id="repository-design" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Repository Design for Token-Efficient Agents</h2>
                     <p>
                         Clean software architecture directly correlates with low AI token consumption. Structuring your repository for AI agent readability delivers dramatic efficiency gains:
@@ -371,7 +398,7 @@
                 </section>
 
                 <!-- Choosing the Right Model for Each Task -->
-                <section class="mb-5">
+                <section id="model-selection-strategy" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Choosing the Right Model for Each Task</h2>
                     <p>
                         Strategically assigning model tiers based on task complexity ensures optimal performance and budget management:
@@ -412,7 +439,7 @@
                 </section>
 
                 <!-- Common Mistakes That Increase Token Costs -->
-                <section class="mb-5">
+                <section id="common-mistakes" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Common Mistakes That Increase Token Costs</h2>
                     <div class="row g-3">
                         <div class="col-md-6">
@@ -443,7 +470,7 @@
                 </section>
 
                 <!-- Example Workflow Comparison -->
-                <section class="mb-5">
+                <section id="workflow-comparison" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Example Workflow: Token-Heavy vs. Token-Efficient</h2>
                     
                     <div class="row g-4 my-3">
@@ -477,7 +504,7 @@
                 </section>
 
                 <!-- Best Practices Checklist -->
-                <section class="mb-5">
+                <section id="checklist" class="mb-5">
                     <div class="p-4 rounded-4 border bg-dark text-light shadow-sm">
                         <h4 class="fw-bold text-warning mb-3"><i class="bi bi-check2-square me-2"></i> Pre-Session Best Practices Checklist</h4>
                         <div class="row g-3 small">
@@ -514,7 +541,7 @@
                 </section>
 
                 <!-- Frequently Asked Questions -->
-                <section class="mb-5">
+                <section id="faq" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-4 fs-2 text-dark">Frequently Asked Questions (FAQ)</h2>
 
                     <div class="accordion" id="faqAccordion">
@@ -599,7 +626,7 @@
                 </section>
 
                 <!-- Conclusion -->
-                <section class="mb-5">
+                <section id="conclusion" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Conclusion</h2>
                     <p>
                         Treating tokens as a finite engineering resource transforms your workflow with AI coding agents. By mastering context engineering, planning before implementation, structuring modular codebases, and choosing the right model tier for each task, you can slash token consumption by 70–85% while enjoying faster responses and higher code quality.
@@ -610,6 +637,27 @@
                 </section>
 
             </article>
+
+            <!-- Cross-Link Related Article Box -->
+            <div class="p-4 my-4 rounded-4 bg-primary-subtle border border-primary-subtle shadow-sm">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="bg-primary text-white rounded-3 p-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px; flex-shrink: 0;">
+                        <i class="bi bi-diagram-3-fill fs-3"></i>
+                    </div>
+                    <div class="flex-grow-1">
+                        <span class="badge bg-primary text-white mb-1">Related Architectural Guide</span>
+                        <h5 class="fw-bold mb-1">
+                            <a href="{{ url('/blog/context-engineering-ai-agents') }}" class="text-dark text-decoration-none hover-link">
+                                Context Engineering: How to Give AI Agents the Right Information
+                            </a>
+                        </h5>
+                        <p class="small text-secondary mb-0">Learn how context engineering helps AI agents access the right information at the right time using compaction, memory, and RAG.</p>
+                    </div>
+                    <a href="{{ url('/blog/context-engineering-ai-agents') }}" class="btn btn-sm btn-primary rounded-pill px-3 text-nowrap d-none d-md-inline-block">
+                        Read Guide <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
 
             <!-- Call to Action Card -->
             <div class="p-4 mt-5 bg-light rounded-4 border text-center shadow-sm">
@@ -624,6 +672,9 @@
             <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
                 <a href="{{ url('/blog') }}" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
                     <i class="bi bi-arrow-left me-1"></i> Back to Blog
+                </a>
+                <a href="{{ url('/blog/trending-ai-blog-topics-2026') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                    Next Article: 50 Trending AI Blog Topics <i class="bi bi-arrow-right ms-1"></i>
                 </a>
             </div>
         </div>

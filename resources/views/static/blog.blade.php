@@ -12,25 +12,87 @@
 
     <!-- Articles Grid -->
     <div class="row g-4">
+        <!-- Trending AI Blog Topics 2026 (Latest) -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI Trends & Strategy</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/trending-ai-blog-topics-2026') }}" class="text-dark text-decoration-none hover-link">
+                            Trending AI Blog Topics to Write About in 2026: 50 Ideas That Can Drive Traffic
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Discover 50 high-impact AI blog topics to write about in 2026, from agentic systems and AI coding agents to AEO, multimodal models, security, and regulation.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/trending-ai-blog-topics-2026') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Context Engineering Blog Card -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI & Architecture</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/context-engineering-ai-agents') }}" class="text-dark text-decoration-none hover-link">
+                            Context Engineering: How to Give AI Agents the Right Information
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Learn how context engineering helps AI agents access the right information at the right time using compaction, memory, and RAG.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/context-engineering-ai-agents') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Token Optimization Blog Card -->
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
                 <div class="card-body p-4 d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-between mb-3">
                         <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
-                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI & Tools</span>
+                        <span class="badge bg-secondary-subtle text-secondary rounded-pill px-2.5 py-1 small">AI & Developer Tools</span>
                     </div>
                     <h2 class="card-title h5 fw-bold mb-3">
                         <a href="{{ url('/blog/optimize-token-usage-coding-agents') }}" class="text-dark text-decoration-none hover-link">
-                            How to Optimize Token Usage in AI Coding Agents: A Practical Developer's Guide
+                            How to Optimize Token Usage in AI Coding Agents: A Practical Guide
                         </a>
                     </h2>
-                    <p class="card-text text-secondary mb-4 flex-grow-1">
-                        Learn how to reduce token consumption in AI coding agents using context engineering, prompt optimization, tool management, and model selection.
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Learn how to reduce token consumption in AI coding agents using context engineering, prompt optimization, and model selection.
                     </p>
                     <div class="pt-3 border-top d-flex align-items-center justify-content-between">
                         <div class="d-flex align-items-center">
-                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 32px; height: 32px; font-size: 14px;">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
                                 T
                             </div>
                             <span class="small text-muted font-weight-medium">Toolzy Team</span>
