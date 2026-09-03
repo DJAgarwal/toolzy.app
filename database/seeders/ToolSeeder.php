@@ -2126,7 +2126,7 @@ class ToolSeeder extends Seeder
             [
                 'page_name' => 'api-request-tester',
                 'category' => 'Advanced Developer Tools',
-                'meta_title' => 'API Request Tester & Performance Analyzer | Free REST API Testing Tool | Toolzy',
+                'meta_title' => 'API Request Tester & Performance Analyzer | Toolzy',
                 'meta_description' => 'Test REST APIs online with GET, POST, PUT, PATCH, DELETE, authentication, headers, response analysis, performance metrics, and code generation. Browser-based and privacy-focused.',
                 'meta_keywords' => 'API request tester, REST API tester, HTTP request tester, API inspector, API debugger, API response viewer, Postman alternative online, REST client, browser API client, cURL importer, API performance analyzer',
                 'json_ld' => json_encode([
@@ -2135,7 +2135,7 @@ class ToolSeeder extends Seeder
                         [
                             '@type' => 'WebPage',
                             '@id' => url('/tools/api-request-tester'),
-                            'name' => 'API Request Tester & Performance Analyzer | Free REST API Testing Tool | Toolzy',
+                            'name' => 'API Request Tester & Performance Analyzer | Toolzy',
                             'url' => url('/tools/api-request-tester'),
                             'description' => 'Test REST APIs online with GET, POST, PUT, PATCH, DELETE, authentication, headers, response analysis, performance metrics, and code generation. Browser-based and privacy-focused.',
                             'inLanguage' => 'en',
@@ -2207,7 +2207,7 @@ class ToolSeeder extends Seeder
             [
                 'page_name' => 'laravel-eloquent-query-analyzer',
                 'category' => 'Advanced Developer Tools',
-                'meta_title' => 'Laravel Eloquent Query Analyzer & Optimizer | Improve Query Performance | Toolzy',
+                'meta_title' => 'Laravel Eloquent Query Analyzer & Optimizer | Toolzy',
                 'meta_description' => 'Analyze Laravel Eloquent queries for N+1 problems, eager loading, indexing opportunities, inefficient patterns, memory usage, pagination, joins, and performance improvements—all in your browser.',
                 'meta_keywords' => 'Laravel Eloquent Query Analyzer, Laravel Query Optimizer, Laravel Performance Analyzer, Optimize Eloquent Queries, Laravel N+1 Detector, Laravel Database Performance Tool, Eloquent Analyzer, Laravel ORM Optimizer',
                 'json_ld' => json_encode([
@@ -2216,7 +2216,7 @@ class ToolSeeder extends Seeder
                         [
                             '@type' => 'WebPage',
                             '@id' => url('/tools/laravel-eloquent-query-analyzer'),
-                            'name' => 'Laravel Eloquent Query Analyzer & Optimizer | Improve Query Performance | Toolzy',
+                            'name' => 'Laravel Eloquent Query Analyzer & Optimizer | Toolzy',
                             'url' => url('/tools/laravel-eloquent-query-analyzer'),
                             'description' => 'Analyze Laravel Eloquent queries for N+1 problems, eager loading, indexing opportunities, inefficient patterns, memory usage, pagination, joins, and performance improvements—all in your browser.',
                             'inLanguage' => 'en',
@@ -2286,7 +2286,7 @@ class ToolSeeder extends Seeder
             [
                 'page_name' => 'instagram-video-downloader',
                 'category' => 'Media & Downloader Tools',
-                'meta_title' => 'Instagram Video Downloader - Download Instagram Reels & Videos Online | Toolzy',
+                'meta_title' => 'Instagram Video Downloader - Download Reels & Videos | Toolzy',
                 'meta_description' => 'Download Instagram Reels and public Instagram videos online with Toolzy. Paste the Instagram link and download videos quickly using a clean and easy interface.',
                 'json_ld' => json_encode([
                     '@context' => 'https://schema.org',
@@ -2294,7 +2294,7 @@ class ToolSeeder extends Seeder
                         [
                             '@type' => 'WebPage',
                             '@id' => url('/tools/instagram-video-downloader'),
-                            'name' => 'Instagram Video Downloader - Download Instagram Reels & Videos Online | Toolzy',
+                            'name' => 'Instagram Video Downloader - Download Reels & Videos | Toolzy',
                             'url' => url('/tools/instagram-video-downloader'),
                             'description' => 'Download Instagram Reels and public Instagram videos online with Toolzy. Paste the Instagram link and download videos quickly using a clean and easy interface.',
                             'inLanguage' => 'en',

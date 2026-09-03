@@ -10,7 +10,7 @@
     <!-- Page Header -->
     <div class="row align-items-center mb-4">
         <div class="col-md-8 col-lg-9 mb-3 mb-md-0">
-            <h1 class="h3 fw-bold mb-1">Laravel Eloquent Query Analyzer & Optimizer</h1>
+            <!-- <h2 class="h3 fw-bold mb-1">Laravel Eloquent Query Analyzer & Optimizer</h2> -->
             <p class="text-muted mb-0">
                 Statically analyze Eloquent models, Query Builder queries, and MongoDB calls for performance bottlenecks, N+1 risks, missing eager loading, and memory bloat.
             </p>
