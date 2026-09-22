@@ -214,8 +214,13 @@ async function batchConvertImages() {
     const files = Array.from(input.files);
     for (let i = 0; i < files.length; i++) {
         const file = files[i];
-        const converted = await convertSingleImage(file, {format, quality, width, height, removeBg, addWatermark, watermarkText, watermarkColor, watermarkFontSize, watermarkImage});
-        results.push(converted);
+        try {
+            const converted = await convertSingleImage(file, {format, quality, width, height, removeBg, addWatermark, watermarkText, watermarkColor, watermarkFontSize, watermarkImage});
+            results.push(converted);
+        } catch (err) {
+            console.error('Error converting file ' + file.name, err);
+            showToast('Failed to convert ' + file.name + ': ' + (err.message || 'Unknown error'), 'danger');
+        }
         // Update progress
         const percent = Math.round(((i+1)/files.length)*100);
         progressBar.style.width = percent + '%';
@@ -241,77 +246,100 @@ function loadImageAsync(file) {
     });
 }
 
-// Uses browser-image-compression for final export!
-async function convertSingleImage(file, options) {
-    // Step 1: Prepare canvas with resize, watermark, background removal
-    return new Promise(resolve => {
+function convertSingleImage(file, options) {
+    return new Promise((resolve, reject) => {
         const reader = new FileReader();
+        reader.onerror = () => reject(new Error('Failed to read image file: ' + file.name));
         reader.onload = function(e) {
             const img = new Image();
-            img.onload = async function() {
-                let drawWidth = options.width && options.width > 0 ? options.width : img.width;
-                let drawHeight = options.height && options.height > 0 ? options.height : img.height;
+            img.onerror = () => reject(new Error('Failed to load image: ' + file.name));
+            img.onload = function() {
+                try {
+                    let drawWidth = options.width && options.width > 0 ? options.width : img.width;
+                    let drawHeight = options.height && options.height > 0 ? options.height : img.height;
 
-                const canvas = document.createElement('canvas');
-                canvas.width = drawWidth;
-                canvas.height = drawHeight;
-                const ctx = canvas.getContext('2d');
-                ctx.drawImage(img, 0, 0, drawWidth, drawHeight);
+                    const canvas = document.createElement('canvas');
+                    canvas.width = drawWidth;
+                    canvas.height = drawHeight;
+                    const ctx = canvas.getContext('2d');
 
-                if (options.removeBg && options.format === 'png') {
-                    const imgData = ctx.getImageData(0, 0, drawWidth, drawHeight);
-                    for (let i = 0; i < imgData.data.length; i += 4) {
-                        if (imgData.data[i] > 240 && imgData.data[i+1] > 240 && imgData.data[i+2] > 240) {
-                            imgData.data[i+3] = 0;
+                    // When converting to formats without alpha support (like JPEG), fill canvas with white first
+                    if (options.format === 'jpeg' || options.format === 'bmp') {
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.fillRect(0, 0, drawWidth, drawHeight);
+                    }
+
+                    ctx.drawImage(img, 0, 0, drawWidth, drawHeight);
+
+                    if (options.removeBg && options.format === 'png') {
+                        const imgData = ctx.getImageData(0, 0, drawWidth, drawHeight);
+                        for (let i = 0; i < imgData.data.length; i += 4) {
+                            if (imgData.data[i] > 240 && imgData.data[i+1] > 240 && imgData.data[i+2] > 240) {
+                                imgData.data[i+3] = 0;
+                            }
                         }
+                        ctx.putImageData(imgData, 0, 0);
                     }
-                    ctx.putImageData(imgData, 0, 0);
-                }
 
-                if (options.addWatermark) {
-                    ctx.save();
-                    if (options.watermarkImage) {
-                        const wmImg = options.watermarkImage;
-                        const w = wmImg.width * 0.25;
-                        const h = wmImg.height * 0.25;
-                        ctx.globalAlpha = 0.5;
-                        ctx.drawImage(wmImg, canvas.width-w-10, canvas.height-h-10, w, h);
-                        ctx.globalAlpha = 1;
+                    if (options.addWatermark) {
+                        ctx.save();
+                        if (options.watermarkImage) {
+                            const wmImg = options.watermarkImage;
+                            const w = wmImg.width * 0.25;
+                            const h = wmImg.height * 0.25;
+                            ctx.globalAlpha = 0.5;
+                            ctx.drawImage(wmImg, canvas.width - w - 10, canvas.height - h - 10, w, h);
+                            ctx.globalAlpha = 1;
+                        }
+                        if (options.watermarkText) {
+                            ctx.font = `bold ${options.watermarkFontSize}px sans-serif`;
+                            ctx.fillStyle = options.watermarkColor || '#FFFFFF';
+                            ctx.textAlign = 'right';
+                            ctx.textBaseline = 'bottom';
+                            ctx.shadowColor = "#000";
+                            ctx.shadowBlur = 4;
+                            ctx.globalAlpha = 0.7;
+                            ctx.fillText(options.watermarkText, canvas.width - 10, canvas.height - 10);
+                            ctx.globalAlpha = 1;
+                        }
+                        ctx.restore();
                     }
-                    if (options.watermarkText) {
-                        ctx.font = `bold ${options.watermarkFontSize}px sans-serif`;
-                        ctx.fillStyle = options.watermarkColor || '#FFFFFF';
-                        ctx.textAlign = 'right';
-                        ctx.textBaseline = 'bottom';
-                        ctx.shadowColor = "#000";
-                        ctx.shadowBlur = 4;
-                        ctx.globalAlpha = 0.7;
-                        ctx.fillText(options.watermarkText, canvas.width-10, canvas.height-10);
-                        ctx.globalAlpha = 1;
-                    }
-                    ctx.restore();
-                }
 
-                // Step 2: Convert canvas to blob
-                canvas.toBlob(async function(baseBlob) {
-                    // Step 3: Use browser-image-compression for final export
                     const outType = getMimeType(options.format);
-                    const compressedBlob = await imageCompression(baseBlob, {
-                        fileType: outType,
-                        initialQuality: options.quality,
-                        useWebWorker: true,
-                    });
-                    const reader2 = new FileReader();
-                    reader2.onload = function(e2) {
-                        const dataURL = e2.target.result;
-                        const ext = options.format;
-                        const baseName = file.name.replace(/\.[^.]+$/, '');
-                        const downloadName = `${baseName}_converted.${ext}`;
-                        resolve({dataURL, downloadName, base64: dataURL});
-                    };
-                    reader2.readAsDataURL(compressedBlob);
-                }, getMimeType(options.format), options.quality);
+                    const ext = options.format;
+                    const baseName = file.name.replace(/\.[^.]+$/, '');
+                    const downloadName = `${baseName}_converted.${ext}`;
 
+                    // Export directly via canvas.toBlob
+                    canvas.toBlob(function(blob) {
+                        if (blob) {
+                            const reader2 = new FileReader();
+                            reader2.onload = function(e2) {
+                                const dataURL = e2.target.result;
+                                resolve({dataURL, downloadName, base64: dataURL});
+                            };
+                            reader2.onerror = function() {
+                                try {
+                                    const dataURL = canvas.toDataURL(outType, options.quality);
+                                    resolve({dataURL, downloadName, base64: dataURL});
+                                } catch (err) {
+                                    reject(err);
+                                }
+                            };
+                            reader2.readAsDataURL(blob);
+                        } else {
+                            try {
+                                const dataURL = canvas.toDataURL(outType, options.quality);
+                                resolve({dataURL, downloadName, base64: dataURL});
+                            } catch (err) {
+                                const dataURL = canvas.toDataURL('image/png');
+                                resolve({dataURL, downloadName, base64: dataURL});
+                            }
+                        }
+                    }, outType, options.quality);
+                } catch (canvasErr) {
+                    reject(canvasErr);
+                }
             };
             img.src = e.target.result;
         };
@@ -407,6 +435,5 @@ function downloadAllAsZip() {
     });
 }
 </script>
-<script src="{{ asset('js/browser-image-compression.js') }}" nonce="{{ $cspNonce }}" defer></script>
 <script src="{{ asset('js/jszip.min.js') }}" nonce="{{ $cspNonce }}" defer></script>
 @endpush
