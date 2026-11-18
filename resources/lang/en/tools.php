@@ -1082,5 +1082,47 @@ return [
                 'answer' => 'Yes, Toolzy’s Instagram Video Downloader is 100% free to use with unlimited downloads and no hidden subscription fees.'
             ]
         ]
+    ],
+    'word-by-word-video-caption-generator' => [
+        'question' => 'What is the AI Word-by-Word Video Caption Generator?',
+        'description' => [
+            'Toolzy’s AI Word-by-Word Video Caption Generator is a free, modern in-browser tool that automatically transcribes speech from your videos, generates microsecond-accurate word-level timestamps, and permanently burns stylish animated subtitles directly into your video files.',
+            'Unlike traditional subtitle tools that show entire boring sentences at once, our generator displays active words synchronized with speech using viral dynamic yellow highlighting—the proven format used by top creators across Instagram Reels, TikTok, and YouTube Shorts to maximize viewer retention and engagement.',
+            'Privacy and security are built into the foundation: 100% of speech recognition and video encoding happens inside your web browser using client-side WebAssembly, WebGPU, and OpenAI Whisper. Zero bytes of your video or audio are ever uploaded to our servers or external cloud APIs, ensuring complete confidentiality for your personal footage and content.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Does this tool download anything dangerous or install software on my computer?',
+                'answer' => 'No, absolutely not. Toolzy does not install any software, executable files (.exe, .pkg, .dmg), browser extensions, or background apps on your computer or mobile device. Everything runs strictly inside your web browser’s sandboxed environment, exactly like opening any normal website. You never have to worry about malware, system changes, or background installations.'
+            ],
+            [
+                'question' => 'Why does the tool download an AI model, and does it take up space on my hard drive?',
+                'answer' => 'To transcribe speech directly on your device without sending your private video to a remote server, your browser temporarily caches an open-source OpenAI Whisper AI neural network model. This works just like standard browser caching for web images, fonts, and scripts. The model is stored in your browser’s temporary storage sandbox and will never modify your personal files.'
+            ],
+            [
+                'question' => 'How do I delete or remove the AI model files from my device?',
+                'answer' => 'You have full control over your storage. You can instantly remove the model at any time by clicking the "Clear Model Cache Now" button in the Caption & AI Styling Options drawer. Additionally, you can turn off the "Keep AI model in browser cache" switch so the tool automatically deletes all downloaded model files from your browser storage the moment your video finishes rendering.'
+            ],
+            [
+                'question' => 'Is my video or audio ever uploaded to your servers or shared with third parties?',
+                'answer' => 'Never. We take your privacy seriously. Neither your video file, audio track, nor transcribed text is ever transmitted to Toolzy servers, OpenAI, or any third-party cloud. All audio extraction, speech-to-text inference, subtitle formatting, and MP4 video rendering occur 100% locally on your own machine.'
+            ],
+            [
+                'question' => 'Can I generate captions offline once the model has been downloaded?',
+                'answer' => 'Yes! Because the Whisper AI speech recognition model and the FFmpeg video rendering engine are stored in your browser cache, you can continue transcribing and creating captioned videos even if you lose your internet connection or go completely offline.'
+            ],
+            [
+                'question' => 'How do word-by-word animated captions improve video engagement?',
+                'answer' => 'Studies show that over 70% of social media users scroll through feeds with the sound turned off. Dynamic word-by-word captions with active yellow highlights instantly grab visual attention, convey your message without audio, and reduce swipe-away rates on TikTok, Instagram Reels, and YouTube Shorts.'
+            ],
+            [
+                'question' => 'What video formats and aspect ratios are supported?',
+                'answer' => 'Toolzy supports popular video formats including MP4, WebM, and MOV (QuickTime). You can caption videos in any aspect ratio, including 9:16 vertical videos (ideal for Reels, Shorts, and TikTok), 1:1 square videos, and 16:9 widescreen landscape videos.'
+            ],
+            [
+                'question' => 'Is this caption tool completely free, and does it add a watermark?',
+                'answer' => 'Yes, Toolzy is 100% free with zero watermarks, no limits, no credit card requirements, and no account sign-up needed. You get a clean, high-definition MP4 with hardcoded subtitles ready for publishing.'
+            ]
+        ]
     ]
 ];

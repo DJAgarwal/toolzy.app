@@ -27,7 +27,7 @@ class Cors
                 ->header('X-XSS-Protection', '1; mode=block')
                 ->header('Referrer-Policy', 'strict-origin-when-cross-origin')
                 ->header('Permissions-Policy', 'geolocation=(self), microphone=()')
-                ->header('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' https://cdnjs.cloudflare.com data:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none';");
+                ->header('Content-Security-Policy', "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' https://cdnjs.cloudflare.com data:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none';");
             }
 
         $response = $next($request);
@@ -37,7 +37,7 @@ class Cors
         $response->headers->set('Access-Control-Allow-Methods', 'POST, GET, PATCH, OPTIONS, PUT, DELETE');
         $response->headers->set('Content-Security-Policy', 
             "default-src 'self' https://cloudflareinsights.com; " .
-            "script-src 'self' https://cdnjs.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com 'nonce-{$nonce}' 'strict-dynamic' 'unsafe-inline'; " .
+            "script-src 'self' https://cdnjs.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com 'nonce-{$nonce}' 'strict-dynamic' 'unsafe-inline' 'wasm-unsafe-eval' 'unsafe-eval'; " .
             "script-src-attr 'unsafe-inline'; " .
             "style-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; " .
             "style-src-elem 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; " .

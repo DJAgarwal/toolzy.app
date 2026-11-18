@@ -16,4 +16,5 @@ return [
     'Online Text to Slug Generator - Toolzy',
     'Online Remove Duplicate Lines from Text - Toolzy',
     'Instagram Video Downloader - Download Reels & Videos - Toolzy',
+    'Free Online AI Word-by-Word Video Caption Generator - Toolzy',
 ];

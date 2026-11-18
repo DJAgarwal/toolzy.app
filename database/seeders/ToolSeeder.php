@@ -2403,6 +2403,139 @@ class ToolSeeder extends Seeder
                     ]
                 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
             ],
+            [
+                'page_name' => 'word-by-word-video-caption-generator',
+                'category' => 'Media & Downloader Tools',
+                'meta_title' => 'Free AI Word-by-Word Video Caption Generator - Auto Subtitles for Reels & TikTok | Toolzy',
+                'meta_description' => 'Create viral word-by-word animated captions for TikTok, Instagram Reels, and YouTube Shorts 100% free in your browser. Powered by local Whisper AI with dynamic yellow word highlighting, zero video uploads, and no watermarks.',
+                'meta_keywords' => 'ai caption generator, word by word captions, auto subtitle generator, viral video subtitles, tiktok captions, instagram reels subtitles, youtube shorts captions, animated captions online, dynamic subtitle generator, yellow highlight captions, speech to text video subtitles, free auto captions no watermark, private video captioning, whisper ai online, burn subtitles into mp4',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/word-by-word-video-caption-generator'),
+                            'name' => 'Free AI Word-by-Word Video Caption Generator - Auto Subtitles for Reels & TikTok | Toolzy',
+                            'url' => url('/tools/word-by-word-video-caption-generator'),
+                            'description' => 'Create viral word-by-word animated captions for TikTok, Instagram Reels, and YouTube Shorts 100% free in your browser. Powered by local Whisper AI with dynamic yellow word highlighting, zero video uploads, and no watermarks.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/word-by-word-video-caption-generator')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp'),
+                            'contactPoint' => [
+                                '@type' => 'ContactPoint',
+                                'contactType' => 'Customer Support',
+                                'email' => 'dheerajagarwal1995@gmail.com',
+                                'availableLanguage' => 'en'
+                            ],
+                            'sameAs' => [
+                                'https://twitter.com/Toolzy',
+                                'https://facebook.com/Toolzy'
+                            ]
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 1,
+                                    'name' => 'Home',
+                                    'item' => url('/')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 2,
+                                    'name' => 'Tools',
+                                    'item' => url('/tools')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 3,
+                                    'name' => 'Word-by-Word Video Caption Generator',
+                                    'item' => url('/tools/word-by-word-video-caption-generator')
+                                ]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'AI Word-by-Word Video Caption Generator',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'MultimediaApplication',
+                            'description' => 'In-browser AI tool that transcribes video speech, computes word-level timestamps, and burns dynamic animated subtitles into MP4 videos with zero server uploads.',
+                            'offers' => [
+                                '@type' => 'Offer',
+                                'price' => '0',
+                                'priceCurrency' => 'USD'
+                            ]
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Does this tool download anything dangerous or install software on my computer?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'No. Toolzy does not install any software, executable files (.exe, .pkg, .dmg), browser extensions, or background apps. Everything runs strictly inside your web browser’s sandboxed environment, exactly like opening any standard web page.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Why does the tool download an AI model, and does it take up space on my hard drive?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'To transcribe speech directly on your device without sending your private video to a remote server, your browser temporarily caches an open-source OpenAI Whisper AI neural network model. This works just like standard browser caching for web images, fonts, and scripts.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'How do I delete or remove the AI model files from my device?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'You can remove the model at any time by clicking the "Clear Model Cache Now" button in the Caption Options drawer, or toggle off "Keep AI model in browser cache" to auto-wipe it after processing.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is my video or audio ever uploaded to your servers or shared with third parties?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Never. Neither your video file, audio track, nor transcribed text is ever transmitted to Toolzy servers, OpenAI, or any third-party cloud. All processing happens 100% locally on your machine.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can I generate captions offline once the model has been downloaded?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes. Once the Whisper AI speech model and video rendering engine are stored in your browser cache, you can continue transcribing and creating captioned videos even without an active internet connection.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What video formats and aspect ratios are supported?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Toolzy supports popular video formats including MP4, WebM, and MOV (QuickTime), across vertical 9:16 (Reels/TikTok/Shorts), 1:1 square, and 16:9 widescreen formats.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is this caption tool completely free, and does it add a watermark?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes, Toolzy is 100% free with zero watermarks, no limits, no credit card requirements, and no account sign-up needed.'
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
         ];
         $urls = [];
         \App\Models\Tool::withoutEvents(function () use ($pages, &$urls) {
