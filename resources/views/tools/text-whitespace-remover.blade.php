@@ -545,10 +545,10 @@ document.addEventListener('DOMContentLoaded', function() {
         cb.addEventListener('change', () => {
             // Option dependency conflicts resolutions
             if (cb === optTrimEveryLine && optTrimEveryLine.checked) {
-                optRemoveLeading.checked = false;
-                optRemoveTrailing.checked = false;
+                if (optRemoveLeading) optRemoveLeading.checked = false;
+                if (optRemoveTrailing) optRemoveTrailing.checked = false;
             } else if ((cb === optRemoveLeading || cb === optRemoveTrailing) && cb.checked) {
-                optTrimEveryLine.checked = false;
+                if (optTrimEveryLine) optTrimEveryLine.checked = false;
             }
             
             if (cb === optRemoveTabs && optRemoveTabs.checked) {

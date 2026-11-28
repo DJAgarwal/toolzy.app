@@ -303,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p class="small text-muted mb-3">${idx.why}</p>
                     <div class="position-relative">
                         <pre class="index-sql"><code>${idx.sql}</code></pre>
-                        <button class="btn btn-sm btn-link text-white position-absolute top-0 end-0 m-2 text-decoration-none" onclick="copyToClipboard('${idx.sql.replace(/'/g, "\\'")}')">
+                        <button type="button" class="btn btn-sm btn-link text-white position-absolute top-0 end-0 m-2 text-decoration-none copy-index-sql">
                             <i class="bi bi-clipboard"></i> Copy
                         </button>
                     </div>
@@ -391,11 +391,12 @@ LIMIT 50;`;
         elements.resultsArea.classList.add('d-none');
     }
 
-    window.copyToClipboard = function(text) {
-        navigator.clipboard.writeText(text).then(() => {
-            showToast('Copied to clipboard!', 'success');
-        });
-    }
+    elements.indexList.addEventListener('click', (e) => {
+        const btn = e.target.closest('.copy-index-sql');
+        if (!btn) return;
+        const sql = btn.closest('.position-relative')?.querySelector('pre.index-sql')?.textContent?.trim();
+        if (sql) copyToClipboard(sql, btn, 'Index SQL copied!');
+    });
 });
 </script>
 @endpush

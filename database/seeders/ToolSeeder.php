@@ -2876,9 +2876,429 @@ class ToolSeeder extends Seeder
                                 [
                                     '@type' => 'Question',
                                     'name' => 'Does it work on scanned PDFs or photos saved as PDF?',
-                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Click Run Browser OCR on Page to run Tesseract.js optical character recognition directly in your browser or draw manual blackout boxes directly on the canvas.']
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Click OCR This Page or OCR All Pages to run Tesseract.js optical character recognition directly in your browser or draw manual blackout boxes directly on the canvas.']
                                 ]
                             ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'ai-prompt-injection-secret-scanner',
+                'category' => 'AI Tools',
+                'meta_title' => 'AI Prompt Injection & Secret Leak Scanner (Client-Side) | Toolzy',
+                'meta_description' => 'Scan LLM prompts, RAG documents, and logs locally for jailbreak overrides, hidden Markdown exfiltration, zero-width Unicode smuggling, Base64 payloads, and leaked API keys.',
+                'meta_keywords' => 'prompt injection scanner, LLM secret leak detector, jailbreak detector, sanitize AI prompts, Shannon entropy secret scanner, hidden unicode checker',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/ai-prompt-injection-secret-scanner'),
+                            'name' => 'AI Prompt Injection & Secret Leak Scanner | Toolzy',
+                            'url' => url('/tools/ai-prompt-injection-secret-scanner'),
+                            'description' => 'Audit LLM prompts and RAG chunks locally for prompt injections, zero-width Unicode smuggling, Base64 payloads, and API keys.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/ai-prompt-injection-secret-scanner')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'AI Prompt Injection & Secret Leak Scanner', 'item' => url('/tools/ai-prompt-injection-secret-scanner')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'AI Prompt Injection & Secret Leak Scanner',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'SecurityApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'ai-background-remover',
+                'category' => 'AI Tools',
+                'meta_title' => 'Free AI Background Remover Offline - Transparent PNG | Toolzy',
+                'meta_description' => 'Remove photo backgrounds 100% locally in your browser using AI neural segmentation or instant 0-MB corner color key. Full-res PNG & WebP export with zero watermarks.',
+                'meta_keywords' => 'free AI background remover, offline background remover, transparent PNG maker no upload, remove background no watermark, local ONNX background removal',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/ai-background-remover'),
+                            'name' => 'Free AI Background Remover Offline | Toolzy',
+                            'url' => url('/tools/ai-background-remover'),
+                            'description' => 'Remove image backgrounds locally in your browser with full-resolution PNG and WebP export and zero watermarks.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/ai-background-remover')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'AI Background Remover', 'item' => url('/tools/ai-background-remover')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Free AI Background Remover',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'MultimediaApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'llm-schema-toon-optimizer',
+                'category' => 'AI Tools',
+                'meta_title' => 'JSON to TOON, JSON Schema, Zod & Pydantic Converter | Toolzy',
+                'meta_description' => 'Convert verbose JSON into compact TOON (Token-Oriented Object Notation) to cut LLM tokens by up to 60%, or generate strict JSON Schema, Zod TypeScript, and Pydantic v2 models.',
+                'meta_keywords' => 'JSON to TOON converter, Token-Oriented Object Notation, LLM token optimizer, JSON to Zod schema, JSON to Pydantic v2, OpenAI structured output schema',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/llm-schema-toon-optimizer'),
+                            'name' => 'JSON to TOON, JSON Schema, Zod & Pydantic Converter | Toolzy',
+                            'url' => url('/tools/llm-schema-toon-optimizer'),
+                            'description' => 'Compress JSON into TOON format to save LLM tokens and auto-generate strict JSON Schema, Zod, and Pydantic v2 definitions.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/llm-schema-toon-optimizer')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'JSON to TOON & LLM Schema Optimizer', 'item' => url('/tools/llm-schema-toon-optimizer')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'JSON to TOON & LLM Schema Optimizer',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'exif-metadata-viewer-privacy-stripper',
+                'category' => 'Image Tools',
+                'meta_title' => 'EXIF Metadata Viewer & GPS Privacy Stripper (No Upload) | Toolzy',
+                'meta_description' => 'Inspect hidden EXIF camera tags, GPS coordinates, and PNG chunks locally in your browser, then remove all tracking metadata losslessly for single photos or ZIP batches.',
+                'meta_keywords' => 'EXIF metadata viewer, remove EXIF data online, strip GPS from photo, image metadata remover no upload, lossless EXIF remover',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/exif-metadata-viewer-privacy-stripper'),
+                            'name' => 'EXIF Metadata Viewer & GPS Privacy Stripper | Toolzy',
+                            'url' => url('/tools/exif-metadata-viewer-privacy-stripper'),
+                            'description' => 'Inspect camera EXIF and GPS coordinates locally and strip sensitive metadata in one click.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/exif-metadata-viewer-privacy-stripper')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'EXIF Metadata Viewer & GPS Stripper', 'item' => url('/tools/exif-metadata-viewer-privacy-stripper')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'EXIF Metadata Viewer & GPS Privacy Stripper',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'UtilitiesApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'svg-optimizer-jsx-converter',
+                'category' => 'Image Tools',
+                'meta_title' => 'SVG Optimizer, Path Cleaner & React JSX Converter | Toolzy',
+                'meta_description' => 'Clean, sanitize, and minify Figma or Illustrator SVGs locally in your browser. Round decimal precision, toggle currentColor, and export React TSX, CSS Data URI, and Vue 3 SFC.',
+                'meta_keywords' => 'SVG optimizer online, SVG to React JSX, SVG cleaner sanitizer, Figma SVG minifier, SVG to CSS data URI, SVG to currentColor',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/svg-optimizer-jsx-converter'),
+                            'name' => 'SVG Optimizer & React JSX Converter | Toolzy',
+                            'url' => url('/tools/svg-optimizer-jsx-converter'),
+                            'description' => 'Optimize, sanitize, and convert SVGs to React JSX, CSS Data URI, and Vue 3 templates locally in your browser.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/svg-optimizer-jsx-converter')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'SVG Optimizer & JSX Converter', 'item' => url('/tools/svg-optimizer-jsx-converter')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'SVG Optimizer & React JSX Converter',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'screen-webcam-recorder-no-watermark',
+                'category' => 'Media & Downloader Tools',
+                'meta_title' => 'Free Online Screen, Webcam & Mic Recorder (No Watermark) | Toolzy',
+                'meta_description' => 'Record your screen, tab, webcam PiP bubble, and microphone audio free in your browser with zero watermarks and zero time limits. Download WebM or convert to MP4 via FFmpeg WASM.',
+                'meta_keywords' => 'online screen recorder no watermark, free screen and webcam recorder, browser screen capture to MP4, no download screen recorder, PiP webcam screen recorder',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/screen-webcam-recorder-no-watermark'),
+                            'name' => 'Free Online Screen, Webcam & Mic Recorder | Toolzy',
+                            'url' => url('/tools/screen-webcam-recorder-no-watermark'),
+                            'description' => 'Capture screen, webcam overlay, and mixed audio directly in browser with WebM and local MP4 export.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/screen-webcam-recorder-no-watermark')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'Screen & Webcam Recorder', 'item' => url('/tools/screen-webcam-recorder-no-watermark')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Free Online Screen & Webcam Recorder',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'MultimediaApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'pdf-splitter-extractor-rotator',
+                'category' => 'PDF & Document Tools',
+                'meta_title' => 'Offline PDF Splitter, Page Extractor & Rotator (No Upload) | Toolzy',
+                'meta_description' => 'Visually split, extract pages by range, rotate 90°, reorder, duplicate, or delete PDF pages losslessly in your browser with zero uploads and instant ZIP page splitting.',
+                'meta_keywords' => 'split PDF offline, extract PDF pages no upload, rotate PDF pages browser, reorder PDF pages free, split PDF to ZIP',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/pdf-splitter-extractor-rotator'),
+                            'name' => 'Offline PDF Splitter, Extractor & Rotator | Toolzy',
+                            'url' => url('/tools/pdf-splitter-extractor-rotator'),
+                            'description' => 'Split, extract, rotate, and reorder PDF pages visually inside your browser with zero uploads.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/pdf-splitter-extractor-rotator')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'PDF Splitter, Extractor & Rotator', 'item' => url('/tools/pdf-splitter-extractor-rotator')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Offline PDF Splitter, Extractor & Rotator',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'UtilitiesApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'markdown-html-to-clean-pdf',
+                'category' => 'PDF & Document Tools',
+                'meta_title' => 'Markdown & HTML to Clean Vector PDF & Invoice Studio | Toolzy',
+                'meta_description' => 'Convert Markdown and HTML into crisp, selectable-text A4 or Letter PDFs with invoice, README, and CV templates—100% browser-side with zero watermarks.',
+                'meta_keywords' => 'markdown to PDF free, HTML to PDF no watermark, markdown invoice generator PDF, clean CV markdown to PDF, vector PDF export browser',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/markdown-html-to-clean-pdf'),
+                            'name' => 'Markdown & HTML to Clean PDF Studio | Toolzy',
+                            'url' => url('/tools/markdown-html-to-clean-pdf'),
+                            'description' => 'Create clean vector-text PDFs and styled HTML from Markdown or HTML templates with zero watermarks.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/markdown-html-to-clean-pdf')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'Markdown & HTML to Clean PDF Studio', 'item' => url('/tools/markdown-html-to-clean-pdf')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Markdown & HTML to Clean PDF Studio',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'BusinessApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'ssh-key-env-secret-entropy-generator',
+                'category' => 'Security',
+                'meta_title' => 'SSH Keypair, .env Secret & Passphrase Entropy Generator | Toolzy',
+                'meta_description' => 'Generate Ed25519/ECDSA/RSA OpenSSH keypairs with SHA-256 fingerprints, Laravel APP_KEY & JWT .env secrets, Diceware passphrases, and password entropy offline via Web Crypto.',
+                'meta_keywords' => 'Ed25519 SSH key generator browser, Laravel APP_KEY generator, .env secret generator, diceware passphrase generator, password entropy crack time calculator',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/ssh-key-env-secret-entropy-generator'),
+                            'name' => 'SSH Keypair, .env Secret & Passphrase Generator | Toolzy',
+                            'url' => url('/tools/ssh-key-env-secret-entropy-generator'),
+                            'description' => 'Generate OpenSSH Ed25519/RSA keypairs, .env secrets, Diceware passphrases, and analyze password entropy locally via Web Crypto.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/ssh-key-env-secret-entropy-generator')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'SSH Key, .env Secret & Entropy Generator', 'item' => url('/tools/ssh-key-env-secret-entropy-generator')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'SSH Keypair, .env Secret & Entropy Generator',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'SecurityApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'curl-openapi-code-generator',
+                'category' => 'Advanced Developer Tools',
+                'meta_title' => 'cURL & OpenAPI to Fetch, Laravel Http, Python & TS Converter | Toolzy',
+                'meta_description' => 'Convert cURL commands and OpenAPI 3.0 JSON specs into JavaScript Fetch, PHP Laravel Http facade, Python requests, Axios, Go net/http, and TypeScript interfaces locally.',
+                'meta_keywords' => 'cURL to fetch, cURL to PHP Laravel Http, cURL to Python requests, OpenAPI to TypeScript code generator, Swagger client code generator',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/curl-openapi-code-generator'),
+                            'name' => 'cURL & OpenAPI Code Generator | Toolzy',
+                            'url' => url('/tools/curl-openapi-code-generator'),
+                            'description' => 'Convert cURL commands and OpenAPI 3.0 specs into Fetch, Laravel Http, Python, Axios, Go, and TypeScript client code.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/curl-openapi-code-generator')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'cURL & OpenAPI Code Generator', 'item' => url('/tools/curl-openapi-code-generator')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'cURL & OpenAPI Code Generator',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
                         ]
                     ]
                 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),

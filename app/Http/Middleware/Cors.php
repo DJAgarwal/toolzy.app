@@ -26,7 +26,7 @@ class Cors
                 ->header('Access-Control-Allow-Headers', 'Content-Type, X-Auth-Token, Authorization, Origin')
                 ->header('X-XSS-Protection', '1; mode=block')
                 ->header('Referrer-Policy', 'strict-origin-when-cross-origin')
-                ->header('Permissions-Policy', 'geolocation=(self), microphone=()')
+                ->header('Permissions-Policy', 'geolocation=(self), microphone=(self), camera=(self), display-capture=(self)')
                 ->header('Content-Security-Policy', "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' https://cdnjs.cloudflare.com data:; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none';");
             }
 
@@ -55,7 +55,7 @@ class Cors
         $response->headers->set('X-Content-Type-Options', 'nosniff');
         $response->headers->set('Cache-Control', 'no-cache, no-store, must-revalidate, max-age=0');
         $response->headers->set('Referrer-Policy', 'strict-origin-when-cross-origin');
-        $response->headers->set('Permissions-Policy', 'geolocation=(self), microphone=()');
+        $response->headers->set('Permissions-Policy', 'geolocation=(self), microphone=(self), camera=(self), display-capture=(self)');
         $response->headers->set('Pragma', 'no-cache');
         $response->headers->set('Expires', '0');
         $response->headers->set('Cross-Origin-Opener-Policy', 'same-origin');
