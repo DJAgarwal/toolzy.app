@@ -262,13 +262,15 @@
                     <div class="p-3 bg-light rounded-3 border mb-3">
                         <h5 class="fw-bold text-dark mb-1"><span class="badge bg-primary me-2">Step 1</span>Download &amp; Install Ollama</h5>
                         <p class="small text-secondary mb-2">
-                            Visit the official download page: <a href="https://ollama.com/download" target="_blank" rel="noopener" class="fw-semibold text-primary">ollama.com/download</a>. Download the Windows installer (<code>OllamaSetup.exe</code>) and run it.
-                        </p>
-                        <p class="small text-secondary mb-0">
-                            Alternatively, install it directly in PowerShell with:
+                            Visit <a href="https://ollama.com/download" target="_blank" rel="noopener" class="fw-semibold text-primary">ollama.com/download</a> to grab the installer for Windows, macOS, or Linux—or install from your terminal:
                         </p>
                         <div class="bg-dark text-light p-2 rounded font-monospace small mt-1">
-                            irm https://ollama.com/install.ps1 | iex
+<pre class="mb-0 text-light"><code># Windows (PowerShell)
+irm https://ollama.com/install.ps1 | iex
+
+# macOS (Homebrew) / Linux
+brew install ollama
+curl -fsSL https://ollama.com/install.sh | sh</code></pre>
                         </div>
                     </div>
 
@@ -483,7 +485,7 @@
                         <li><strong>Q8_0 (8-bit):</strong> Requires ~8.5GB. Very close to uncompressed FP16 fidelity, but requires double the memory of Q4.</li>
                     </ul>
                     <p class="small text-muted">
-                        <em>Rule of Thumb:</em> For general chatting and writing on consumer hardware, always start with <strong>Q4_K_M</strong> or <strong>Q5_K_M</strong>.
+                        <em>Rule of Thumb:</em> For general chatting and writing on consumer hardware, always start with <strong>Q4_K_M</strong> or <strong>Q5_K_M</strong>. Want to dive deeper into GGUF super-blocks, KV-cache quantization, and RAM math? Read our dedicated <a href="{{ url('/blog/what-is-llm-quantization') }}" class="text-primary fw-semibold text-decoration-none">LLM Quantization Guide</a>.
                     </p>
                 </section>
 
@@ -548,15 +550,15 @@
                 <section id="developer-integration" class="mb-5">
                     <h2 class="fw-bold mb-3 fs-2 text-dark">11. How Developers Can Use Local AI Models in Their Applications</h2>
                     <p>
-                        Because Ollama runs a local HTTP REST API at <code>http://localhost:11434</code>, any programming language that supports HTTP requests can interact with local AI models.
+                        Ollama exposes both a native API (<code>http://localhost:11434/api/chat</code>) and an <strong>OpenAI-compatible endpoint</strong> (<code>http://localhost:11434/v1</code>; LM Studio uses <code>http://localhost:1234/v1</code>). That means any Python, Node.js, or PHP/Laravel SDK can point to your local machine without paying API fees.
                     </p>
                     <p>
-                        Here is a complete, working example showing how a <strong>PHP / Laravel</strong> application can query a local Ollama model without using third-party paid API keys:
+                        Here is a clean, working <strong>PHP / Laravel</strong> example querying Ollama's native chat endpoint (or you can test requests interactively in our <a href="{{ url('/tools/api-request-tester') }}" class="text-primary fw-semibold text-decoration-none">API Request Tester</a>):
                     </p>
 
                     <!-- PHP Code Example -->
                     <div class="bg-dark text-light p-4 rounded-4 shadow-sm my-3 font-monospace small">
-                        <div class="text-secondary mb-2">// Querying local Ollama model in PHP</div>
+                        <div class="text-secondary mb-2">// Querying local Ollama model in PHP (or use Laravel's Http::post())</div>
 <pre class="text-white mb-0"><code>&lt;?php
 
 $payload = [
@@ -594,7 +596,7 @@ echo $result['message']['content'] ?? 'No response received.';
                     </div>
 
                     <p class="small text-secondary">
-                        You can use this simple pattern to build private internal documentation assistants, automated test generators, and database query analyzers without paying a cent in API tokens.
+                        <strong>Next Projects Using Your Local Model:</strong> Connect Ollama to VS Code for unlimited free autocomplete in our <a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="text-primary fw-semibold text-decoration-none">Free AI Coding Assistants Guide</a>, or chat over private PDFs offline in our <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-primary fw-semibold text-decoration-none">Local RAG Tutorial</a>.
                     </p>
                 </section>
 
@@ -753,7 +755,7 @@ echo $result['message']['content'] ?? 'No response received.';
                             </h2>
                             <div id="faqC6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-secondary small">
-                                    Yes. Tools like Ollama and LM Studio expose OpenAI-compatible local HTTP REST APIs (such as <code>http://localhost:11434/api/chat</code>). Developers can connect PHP/Laravel, Python, Node.js, and other applications to query local models without paying API fees or using cloud API keys.
+                                    Yes. Tools like Ollama and LM Studio expose both native endpoints (such as <code>http://localhost:11434/api/chat</code>) and OpenAI-compatible REST endpoints (<code>/v1/chat/completions</code>). Developers can connect PHP/Laravel, Python, and Node.js apps to query local models without paying API fees.
                                 </div>
                             </div>
                         </div>

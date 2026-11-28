@@ -303,7 +303,7 @@
                                     - User Tier: Enterprise VIP (Max instant refund: $500)<br>
                                     - Order #8492: Shipped 3 days ago, tracking shows damaged in transit<br>
                                     - Active Policy: Section 4.2 Automated Freight Replacement<br>
-                                    - Action Tools: `issue_refund(id, amount)`, `reship_order(id)`
+                                    - Action Tools: <code>issue_refund(id, amount)</code>, <code>reship_order(id)</code>
                                 </div>
                                 <p class="small text-secondary mb-0">The agent executes an accurate, policy-compliant refund tool call in 1 turn without human escalation.</p>
                             </div>
@@ -603,7 +603,7 @@
                         User Query → Vector Embeddings → Top 5 Chunks → Append to Prompt
                     </div>
                     <p>
-                        In context engineering, retrieval is a multi-dimensional routing system that dynamically pulls together diverse state streams:
+                        In context engineering, retrieval is a multi-dimensional routing system that dynamically pulls together diverse state streams (explore our <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-primary fw-semibold text-decoration-none">complete RAG &amp; Vector Database guide</a> for indexing and reranking implementation details):
                     </p>
 
                     <div class="row g-3 my-4">
@@ -667,8 +667,19 @@
         # 4. Truncated & Sanitized Execution History
         sanitized_history = self._compact_and_sanitize(last_turns)
         context.extend(sanitized_history)
-        
-        return context</code></pre>
+
+        return context
+
+    def _compact_and_sanitize(self, turns: list, max_tool_chars: int = 1200, keep_recent: int = 6) -> list:
+        """Keep recent turns, trim bloated tool payloads, and stay under token budget."""
+        recent = turns[-keep_recent:]
+        cleaned = []
+        for msg in recent:
+            content = str(msg.get("content", ""))
+            if msg.get("role") == "tool" and len(content) > max_tool_chars:
+                content = content[:max_tool_chars] + "\n...[truncated; inspect artifact handle for full output]"
+            cleaned.append({**msg, "content": content})
+        return cleaned</code></pre>
                         </div>
                     </div>
                 </section>
@@ -705,7 +716,7 @@
                                     - Root Cause: OrderController:L45 threw NullException due to missing billing_address.<br>
                                     - Ruled Out: Database connection & migration schema verified OK.<br>
                                     - Current Progress: Added null-coalescing check in OrderController.<br>
-                                    - Next Step: Run `phpunit tests/Feature/OrderTest.php`.
+                                    - Next Step: Run <code>phpunit tests/Feature/OrderTest.php</code>.
                                 </div>
                             </div>
                         </div>
@@ -807,7 +818,7 @@
                 <section id="tool-context" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Tool Context: Don't Overload Agents with Tools</h2>
                     <p>
-                        Every tool registered with an LLM incurs a <strong>Context Tax</strong>. Tool schemas (names, parameters, descriptions, and enum definitions) are injected into the context window on <em>every single model call</em>.
+                        Every tool registered with an LLM—whether via native function calling or <a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="text-primary fw-semibold text-decoration-none">MCP servers</a>—incurs a <strong>Context Tax</strong>. Tool schemas (names, parameters, descriptions, and enum definitions) are injected into the context window on <em>every single model call</em>.
                     </p>
                     <p>
                         Providing an agent with 40 general-purpose tools burns 8,000+ tokens before the agent reads a single word of user input. Even worse, tool overload creates a massive "confusion matrix", causing the agent to pick incorrect tools or hallucinate non-existent arguments.
@@ -839,7 +850,7 @@
                 <section id="coding-agents" class="mb-5">
                     <h2 class="fw-bold mt-4 mb-3 fs-2 text-dark">Context Engineering for AI Coding Agents</h2>
                     <p>
-                        Modern software repositories contain millions of tokens. High-performing coding agents (like Claude Code, Cursor, AGY, and Copilot Workspace) rely on <strong>progressive context discovery</strong>:
+                        Modern software repositories contain millions of tokens. High-performing <a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="text-primary fw-semibold text-decoration-none">AI coding agents</a> (such as Claude Code, Cursor, Windsurf, Cline, and Gemini CLI) rely on <strong>progressive context discovery</strong>:
                     </p>
 
                     <div class="p-4 rounded-4 bg-light border my-4">
@@ -958,6 +969,11 @@
                                     <td class="fw-semibold">Human Intervention Rate (HIR)</td>
                                     <td>How frequently a human engineer must rescue or redirect the agent</td>
                                     <td><span class="badge bg-primary">Lower (&lt;10%)</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-semibold">Context Compaction Ratio (CCR)</td>
+                                    <td>Ratio of compacted state snapshot tokens vs. raw accumulated turn history</td>
+                                    <td><span class="badge bg-primary">Lower (&lt;20%)</span></td>
                                 </tr>
                             </tbody>
                         </table>

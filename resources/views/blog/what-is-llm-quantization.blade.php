@@ -452,6 +452,16 @@
                     </ol>
 
                     <div class="p-4 bg-light rounded-4 border my-4">
+                        <h6 class="fw-bold text-dark mb-2"><i class="bi bi-calculator text-primary me-2"></i> Quick 10-Second RAM Estimation Formula</h6>
+                        <div class="bg-dark text-light p-3 rounded font-monospace small mb-3">
+                            Total Memory &approx; (Parameters_in_Billions &times; Bits &divide; 8) &times; 1.15 + KV_Cache + ~1.5 GB Runtime
+                        </div>
+                        <p class="small text-secondary mb-2">
+                            <strong>Pro Tip — Quantize the KV Cache Too:</strong> In Ollama, enabling Flash Attention and 8-bit KV cache quantization cuts long-context memory overhead roughly in half (crucial when running local <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-primary fw-semibold text-decoration-none">RAG</a> or <a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="text-primary fw-semibold text-decoration-none">coding assistants</a> with 16K–32K context windows):
+                        </p>
+                        <div class="bg-dark text-light p-2 rounded font-monospace small mb-3">
+                            OLLAMA_FLASH_ATTENTION=1 OLLAMA_KV_CACHE_TYPE=q8_0 ollama serve
+                        </div>
                         <h6 class="fw-bold text-dark mb-2"><i class="bi bi-question-circle text-primary me-2"></i> Can You Run an 8B Model on a Computer With 8 GB of RAM?</h6>
                         <p class="small text-secondary mb-0">
                             <strong>Technically yes, but practically challenging.</strong> A 4-bit 8B model requires ~4.6 GB for weights plus ~1.5 GB for context buffers. On an 8 GB Windows machine, the operating system alone uses 3–4 GB, leaving only 4 GB free. Loading the model forces Windows into aggressive pagefile disk swapping, resulting in sluggish performance. For 7B–8B models, <strong>16 GB of system RAM</strong> provides a vastly smoother, stutter-free experience.
@@ -586,10 +596,11 @@
 
                     <h4 class="fw-bold text-dark mt-4 mb-2">Is Q4_K_M Always Superior to Other Quantizations?</h4>
                     <p>
-                        Not in every scenario. If your system has sufficient RAM to spare, testing higher quantizations can yield subtle improvements:
+                        Not in every scenario. If your system has sufficient RAM to spare—or if disk space is even tighter—consider these GGUF variants:
                     </p>
                     <ul class="text-secondary small">
-                        <li><strong>Q4_K_M:</strong> The optimal choice when memory is tight and you want maximum speed.</li>
+                        <li><strong>IQ4_XS / IQ3_M (Importance-Matrix Quants):</strong> Calibrated with an <code>imatrix</code> dataset so critical weights are preserved better at 3–4 bits; <code>IQ4_XS</code> often beats older <code>Q4_0</code> at slightly smaller file sizes.</li>
+                        <li><strong>Q4_K_M:</strong> The optimal default when memory is tight and you want maximum CPU/GPU speed.</li>
                         <li><strong>Q5_K_M:</strong> Uses 5-bit mixed precision. Provides a noticeable boost in coding accuracy and logical reasoning for only ~15% more RAM.</li>
                         <li><strong>Q6_K:</strong> Near-FP16 fidelity with ~40% weight compression.</li>
                         <li><strong>Q8_0:</strong> Essentially indistinguishable from FP16; perfect if your RAM budget allows it.</li>
@@ -633,6 +644,11 @@
                                     <td><strong class="font-monospace text-primary">bitsandbytes (NF4)</strong></td>
                                     <td class="small">Hugging Face Transformers, PyTorch, QLoRA Fine-Tuning</td>
                                     <td class="small text-secondary">On-the-fly 4-bit NormalFloat loading; widely used for fine-tuning LLMs on single GPUs.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong class="font-monospace text-primary">FP8 (E4M3)</strong></td>
+                                    <td class="small">vLLM, SGLang, TensorRT-LLM (RTX 40/50, H100+ GPUs)</td>
+                                    <td class="small text-secondary">Hardware-accelerated 8-bit floating-point inference delivering near-BF16 accuracy at ~2x throughput on modern Tensor Cores.</td>
                                 </tr>
                             </tbody>
                         </table>

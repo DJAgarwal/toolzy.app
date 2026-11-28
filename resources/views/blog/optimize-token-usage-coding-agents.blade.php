@@ -35,7 +35,7 @@
                         <h5 class="fw-bold mb-2 text-dark">Executive Summary & Key Takeaways</h5>
                         <ul class="mb-0 text-secondary ps-3 small leading-relaxed">
                             <li><strong>Context Engineering over Prompt Length:</strong> Up to 85% of consumed tokens stem from automated context injection, tool execution schemas, and workspace history—not user prompts.</li>
-                            <li><strong>Disciplined Workflows Save Millions:</strong> Implementing planning phases (`/plan`), modular micro-tasks, and routine conversation resets slashes API costs by up to 80%.</li>
+                            <li><strong>Disciplined Workflows Save Millions:</strong> Implementing planning phases (<code>/plan</code>), modular micro-tasks, and routine conversation resets slashes API costs by up to 80%.</li>
                             <li><strong>Model Selection Strategy:</strong> Pairing lightweight discovery models (e.g., Gemini Flash, Claude Haiku) with heavy reasoning models (Claude 3.7 Sonnet, OpenAI o3-mini) delivers optimal speed and cost efficiency.</li>
                         </ul>
                     </div>
@@ -301,9 +301,18 @@
                         <div class="col-12">
                             <div class="p-4 rounded-4 border bg-body-tertiary">
                                 <h4 class="fw-bold text-primary mb-2">7. Exclude Build Artifacts and Generated Files</h4>
-                                <p class="text-secondary mb-0">
-                                    Configure <code>.gitignore</code>, <code>.cursorignore</code>, or tool filters to exclude build folders (<code>dist/</code>, <code>node_modules/</code>, <code>vendor/</code>, <code>storage/</code>) from AI file indexing.
+                                <p class="text-secondary mb-3">
+                                    Configure <code>.gitignore</code>, <code>.cursorignore</code>, or <code>.aiignore</code> so agents never burn tokens indexing dependencies, compiled assets, or logs:
                                 </p>
+                                <div class="bg-dark text-light p-3 rounded-3 font-monospace small mb-0">
+<pre class="mb-0 text-light"><code>node_modules/
+vendor/
+dist/
+build/
+storage/logs/
+*.min.js
+package-lock.json</code></pre>
+                                </div>
                             </div>
                         </div>
 
@@ -312,7 +321,7 @@
                             <div class="p-4 rounded-4 border bg-body-tertiary">
                                 <h4 class="fw-bold text-primary mb-2">8. Restrict Unnecessary Tools and MCP Servers</h4>
                                 <p class="text-secondary mb-0">
-                                    Tool definitions and MCP schemas are injected into every prompt turn. Disable unused MCP servers or heavy external search tools when performing focused local code editing.
+                                    Tool definitions and <a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="text-primary fw-semibold text-decoration-none">MCP server</a> schemas are injected into every prompt turn. Disable unused MCP servers or heavy external search tools when performing focused local code editing.
                                 </p>
                             </div>
                         </div>
@@ -352,7 +361,7 @@
                             <div class="p-4 rounded-4 border bg-body-tertiary">
                                 <h4 class="fw-bold text-primary mb-2">12. Monitor Token Usage Continuously</h4>
                                 <p class="text-secondary mb-0">
-                                    Keep real-time token tracking widgets visible in your IDE or terminal CLI. Instant visibility alerts you to runaway agent loops or context window bloat before costs escalate.
+                                    Keep real-time token tracking widgets visible in your IDE or terminal CLI—or check prompt and rule-file sizes upfront with our <a href="{{ url('/tools/word-character-counter') }}" class="text-primary fw-semibold text-decoration-none">Word &amp; Character Counter</a> (roughly 4 characters per token). Instant visibility alerts you to runaway agent loops before costs escalate.
                                 </p>
                             </div>
                         </div>
@@ -378,8 +387,19 @@
 
                     <h4 class="fw-bold fs-4 text-dark mt-4 mb-2">Creating Lightweight Agent Documentation (AGENTS.md, CLAUDE.md)</h4>
                     <p>
-                        Provide concise, high-signal project documentation files (e.g. <code>AGENTS.md</code>, <code>CLAUDE.md</code>, or <code>.cursorrules</code>). Keep these files under 150 lines, focusing strictly on essential architecture conventions, coding standards, and primary build/test scripts.
+                        Provide concise, high-signal project documentation files (see our <a href="{{ url('/blog/context-engineering-ai-agents') }}" class="text-primary fw-semibold text-decoration-none">Context Engineering Guide</a>). Keep <code>AGENTS.md</code> or <code>CLAUDE.md</code> under 150 lines so the agent learns your project rules on turn 1 without wasting tokens:
                     </p>
+                    <div class="bg-dark text-light p-3 rounded-3 font-monospace small mb-3">
+<pre class="mb-0 text-light"><code># AGENTS.md (Keep concise &lt; 150 lines)
+## Stack &amp; Commands
+- Framework: Laravel 12 (PHP 8.3) + Bootstrap 5
+- Test command: `php artisan test --filter=BlogTest`
+- View check: `php artisan view:cache &amp;&amp; php artisan view:clear`
+
+## Conventions
+- Keep controller logic thin; move business logic into `app/Services/`.
+- Never scan `vendor/`, `node_modules/`, or `storage/logs/`.</code></pre>
+                    </div>
                 </section>
 
                 <!-- Repository Design for Token-Efficient Agents -->
@@ -416,8 +436,14 @@
                             </thead>
                             <tbody>
                                 <tr>
+                                    <td class="fw-semibold">Local / Unlimited ($0)</td>
+                                    <td>Ollama (<code>qwen2.5-coder:1.5b</code> / <code>7b</code>)</td>
+                                    <td>Inline Tab autocomplete, offline boilerplate, private codebases (<a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="text-primary text-decoration-none">setup guide</a>)</td>
+                                    <td><span class="badge bg-primary">$0 (Local)</span></td>
+                                </tr>
+                                <tr>
                                     <td class="fw-semibold">Fast / Lightweight</td>
-                                    <td>Gemini 2.5 Flash, Claude 3.5 Haiku, GPT-4o-mini</td>
+                                    <td>Gemini 2.5 Flash, Claude Haiku, GPT-4o-mini</td>
                                     <td>File discovery, broad grep searches, doc formatting, basic boilerplate</td>
                                     <td><span class="badge bg-success">Very Low ($)</span></td>
                                 </tr>

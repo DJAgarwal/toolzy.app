@@ -325,7 +325,7 @@
                                 <p class="small text-secondary mb-2">
                                     The core cognitive engine responsible for interpreting goals, evaluating tool outputs, planning subsequent actions, and synthesizing final answers.
                                 </p>
-                                <small class="text-muted"><strong>Examples:</strong> OpenAI GPT-4o, Anthropic Claude 3.5 Sonnet, Google Gemini 2.0 / 1.5 Pro, Meta Llama 3.3, DeepSeek-V3.</small>
+                                <small class="text-muted"><strong>Examples:</strong> OpenAI GPT-4o / o3, Anthropic Claude Sonnet &amp; Opus, Google Gemini 2.5 Pro / Flash, Meta Llama 3.3 / 4, DeepSeek-V3 / R1, Qwen 2.5 / 3.</small>
                             </div>
                         </div>
 
@@ -595,19 +595,22 @@ source venv/bin/activate
 pip install openai</code></pre>
                     </div>
 
-                    <h4 class="fw-bold text-dark mt-4 mb-2">Step 2: Configure Your API Key</h4>
-                    <p class="small text-secondary">Export your OpenAI API key as an environment variable (or configure your base URL to connect to local Ollama / LM Studio instances):</p>
+                    <h4 class="fw-bold text-dark mt-4 mb-2">Step 2: Configure Your API Key (or Run 100% Free With Local Ollama)</h4>
+                    <p class="small text-secondary">Export your OpenAI API key as an environment variable—or point the OpenAI client at a local <a href="{{ url('/blog/how-to-run-ai-models-locally-on-pc-free') }}" class="text-primary text-decoration-none fw-semibold">Ollama</a> instance (e.g., <code>qwen2.5:7b</code> or <code>llama3.2</code>) to run the entire agent locally for $0:</p>
                     
                     <div class="bg-dark text-light p-3 rounded-3 font-monospace small mb-3">
-<pre class="mb-0 text-light"><code># Windows PowerShell
+<pre class="mb-0 text-light"><code># Option A: OpenAI Cloud (Windows PowerShell / Linux / macOS)
 $env:OPENAI_API_KEY="sk-your-openai-key-here"
+# export OPENAI_API_KEY="sk-your-openai-key-here"
 
-# Linux / macOS
-export OPENAI_API_KEY="sk-your-openai-key-here"</code></pre>
+# Option B: 100% Free Local Ollama (run `ollama pull qwen2.5:7b` first)
+$env:OPENAI_BASE_URL="http://localhost:11434/v1"
+$env:OPENAI_API_KEY="ollama"
+$env:AGENT_MODEL="qwen2.5:7b"</code></pre>
                     </div>
 
                     <h4 class="fw-bold text-dark mt-4 mb-2">Step 3: Complete Python Code (agent.py)</h4>
-                    <p class="small text-secondary">Create a new file named <code>agent.py</code> and paste the following implementation:</p>
+                    <p class="small text-secondary">Create a new file named <code>agent.py</code> and paste the following implementation (includes safe AST math evaluation, malformed-JSON recovery, iteration caps, and a token budget guard):</p>
 
                     <div class="bg-dark text-light p-3 rounded-3 font-monospace small mb-3" style="max-height: 650px; overflow-y: auto;">
 <pre class="mb-0 text-light"><code>import ast
@@ -616,9 +619,9 @@ import operator
 import os
 from openai import OpenAI
 
-# Initialize the OpenAI client (reads OPENAI_API_KEY from environment)
+# Reads OPENAI_API_KEY and optional OPENAI_BASE_URL (for Ollama / local servers)
 client = OpenAI()
-MODEL = "gpt-4o-mini"
+MODEL = os.getenv("AGENT_MODEL", "gpt-4o-mini")
 
 # ==============================================================================
 # TOOL 1: Safe Mathematical Calculator (AST based evaluation)
@@ -767,7 +770,9 @@ def run_agent(user_input: str) -> str:
         {"role": "user", "content": user_input}
     ]
 
-    max_iterations = 6  # Prevent infinite execution loops
+    max_iterations = 6       # Prevent infinite execution loops
+    max_token_budget = 25000 # Hard cost/runaway token guardrail
+    tokens_used = 0
 
     for iteration in range(max_iterations):
         response = client.chat.completions.create(
@@ -776,6 +781,11 @@ def run_agent(user_input: str) -> str:
             tools=tools,
             tool_choice="auto"
         )
+        if response.usage:
+            tokens_used += response.usage.total_tokens
+            if tokens_used > max_token_budget:
+                return f"Stopped: token budget exceeded ({tokens_used} tokens)."
+
         assistant_message = response.choices[0].message
         messages.append(assistant_message.model_dump(exclude_none=True))
 
@@ -783,11 +793,15 @@ def run_agent(user_input: str) -> str:
         if not assistant_message.tool_calls:
             return assistant_message.content
 
-        # Handle requested tool calls
+        # Handle requested tool calls with JSON validation for self-correction
         for tool_call in assistant_message.tool_calls:
             func_name = tool_call.function.name
-            func_args = json.loads(tool_call.function.arguments)
-            tool_output = execute_tool(func_name, func_args)
+            try:
+                func_args = json.loads(tool_call.function.arguments)
+                tool_output = execute_tool(func_name, func_args)
+            except json.JSONDecodeError as err:
+                func_args = tool_call.function.arguments
+                tool_output = f"Error: Invalid JSON arguments ({err}). Retry with valid JSON."
 
             print(f"  [Tool Invoked] -> {func_name}({func_args})")
             print(f"  [Tool Output]  -> {tool_output}")
@@ -882,13 +896,19 @@ if __name__ == "__main__":
                         <div class="col-md-6">
                             <div class="p-3 rounded-3 bg-body-tertiary border h-100">
                                 <h6 class="fw-bold text-primary mb-1"><i class="bi bi-database-check me-2"></i>3. Long-Term Vector Memory (RAG)</h6>
-                                <p class="small text-secondary mb-0">Store previous research notes and user preferences in SQLite, PostgreSQL (pgvector), or ChromaDB to retain cross-session episodic memory.</p>
+                                <p class="small text-secondary mb-0">Store previous research notes and company docs in PostgreSQL (<code>pgvector</code>) or ChromaDB to add cross-session retrieval—learn how in our <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-primary fw-semibold text-decoration-none">complete RAG guide</a>.</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="p-3 rounded-3 bg-body-tertiary border h-100">
                                 <h6 class="fw-bold text-primary mb-1"><i class="bi bi-person-check-fill me-2"></i>4. Human-in-the-Loop Sign-Off</h6>
                                 <p class="small text-secondary mb-0">Enforce approval gates before sensitive operations: an agent can draft an email or SQL update automatically, but requires user authorization before executing it.</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="p-3 rounded-3 bg-body-tertiary border h-100">
+                                <h6 class="fw-bold text-primary mb-1"><i class="bi bi-plug-fill me-2"></i>5. Standardized Tooling via Model Context Protocol (MCP)</h6>
+                                <p class="small text-secondary mb-0">Instead of writing custom wrappers for every database and SaaS API, expose tools through <a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="text-primary fw-semibold text-decoration-none">MCP servers</a> so your agent can discover and reuse capabilities across clients seamlessly.</p>
                             </div>
                         </div>
                     </div>
@@ -1052,19 +1072,24 @@ if __name__ == "__main__":
                                     <td>JSON Schema, Pydantic, OpenAI strict mode</td>
                                 </tr>
                                 <tr>
-                                    <td class="fw-semibold">Context Engineering</td>
+                                    <td class="fw-semibold"><a href="{{ url('/blog/context-engineering-ai-agents') }}" class="text-primary text-decoration-none">Context Engineering</a></td>
                                     <td>Supplying the exact state, tokens, and history required per turn</td>
                                     <td>Context compaction, prompt caching</td>
                                 </tr>
                                 <tr>
-                                    <td class="fw-semibold">Model Context Protocol (MCP)</td>
+                                    <td class="fw-semibold"><a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="text-primary text-decoration-none">Model Context Protocol (MCP)</a></td>
                                     <td>Open standard for securely connecting agents to tools and data sources</td>
-                                    <td>Anthropic MCP SDK, local servers</td>
+                                    <td>Python FastMCP SDK, local &amp; remote servers</td>
                                 </tr>
                                 <tr>
-                                    <td class="fw-semibold">RAG &amp; Vector Databases</td>
-                                    <td>Provides episodic long-term memory and knowledge retrieval</td>
-                                    <td>Chroma, pgvector, LanceDB</td>
+                                    <td class="fw-semibold"><a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-primary text-decoration-none">RAG &amp; Vector Databases</a></td>
+                                    <td>Provides episodic long-term memory and grounded knowledge retrieval</td>
+                                    <td>pgvector, Chroma, LanceDB, hybrid search</td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-semibold"><a href="{{ url('/blog/optimize-token-usage-coding-agents') }}" class="text-primary text-decoration-none">Token Optimization</a></td>
+                                    <td>Controls latency, context bloat, and API spend across multi-step loops</td>
+                                    <td>Model tiering, scoped files, session resets</td>
                                 </tr>
                                 <tr>
                                     <td class="fw-semibold">Orchestration Frameworks</td>
@@ -1072,9 +1097,9 @@ if __name__ == "__main__":
                                     <td>LangGraph, OpenAI Agents SDK, CrewAI</td>
                                 </tr>
                                 <tr>
-                                    <td class="fw-semibold">Local AI Models</td>
+                                    <td class="fw-semibold"><a href="{{ url('/blog/how-to-run-ai-models-locally-on-pc-free') }}" class="text-primary text-decoration-none">Local AI Models</a></td>
                                     <td>Run zero-cost, private agent experimentation on your own PC</td>
-                                    <td>Ollama, LM Studio, GGUF models</td>
+                                    <td>Ollama, LM Studio, <a href="{{ url('/blog/what-is-llm-quantization') }}" class="text-primary text-decoration-none">GGUF models</a></td>
                                 </tr>
                             </tbody>
                         </table>

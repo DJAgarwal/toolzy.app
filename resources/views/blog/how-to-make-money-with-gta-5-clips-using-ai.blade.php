@@ -253,6 +253,9 @@
                         <p>
                             Configure OBS Studio to record GTA 5 in high definition (1080p at 60 FPS is ideal for smooth gameplay playback). Always capture your own original gameplay rather than ripping clips from other creators; original footage gives you total control, prevents immediate copyright strikes, and avoids YouTube's reused content penalties.
                         </p>
+                        <div class="p-3 bg-light rounded-3 border small text-secondary mb-3">
+                            <strong>OBS Pro Setup:</strong> Record to <strong>MKV</strong> with OBS's auto-remux to MP4 enabled (so a game crash never corrupts a 1-hour recording), and split <strong>Track 1 (Microphone)</strong> and <strong>Track 2 (Game Audio)</strong> so Whisper transcribes clean voice commentary without explosions drowning out words.
+                        </div>
                         <p class="text-secondary small">
                             <strong>Content themes to focus on during your session:</strong>
                         </p>
@@ -272,9 +275,14 @@
                             Manually re-watching a full 60-minute recording to locate 3 or 4 clips is a huge time sink. AI can help you locate the best moments through speech analysis:
                         </p>
                         <ol class="text-secondary">
-                            <li>Extract the audio track from your gameplay file.</li>
-                            <li>Run Whisper speech-to-text to transcribe your spoken commentary.</li>
-                            <li>Pass the timestamped transcript to an LLM with a prompt such as: <em>"Identify the top 5 most exciting, shocking, or funny moments based on voice excitement and dialogue punchlines, and return their start and end timestamps."</em></li>
+                            <li>Extract or transcribe your isolated commentary track directly with Whisper AI using word-level timestamps:</li>
+                        </ol>
+                        <div class="bg-dark text-light p-3 rounded-3 font-monospace small mb-3">
+<pre class="mb-0 text-light"><code># Generate word-level JSON timestamps from your gameplay audio
+whisper gameplay.mp4 --model base --word_timestamps True --output_format json</code></pre>
+                        </div>
+                        <ol class="text-secondary" start="2">
+                            <li>Pass the timestamped transcript to an LLM (cloud or <a href="{{ url('/blog/how-to-run-ai-models-locally-on-pc-free') }}" class="text-primary fw-semibold text-decoration-none">local Ollama</a>) with a prompt such as: <em>"Identify the top 5 most exciting, shocking, or funny moments based on voice excitement and dialogue punchlines, and return their start and end timestamps."</em></li>
                             <li>Review the flagged timestamps in your editor and trim the corresponding video clips.</li>
                         </ol>
                         <div class="p-3 bg-light rounded-3 border small text-secondary my-2">
@@ -295,13 +303,19 @@
                             <div class="col-md-6">
                                 <div class="p-3 border rounded-3 bg-light h-100">
                                     <h6 class="fw-bold text-dark mb-1">Method A: Center Crop</h6>
-                                    <p class="small text-secondary mb-0">Crop the center 1080 × 1920 window. Great for driving clips where your vehicle stays centered on the road.</p>
+                                    <p class="small text-secondary mb-2">Crop the center 1080 &times; 1920 window. Great for driving clips where your vehicle stays centered on the road.</p>
+                                    <div class="bg-dark text-light p-2 rounded font-monospace" style="font-size: 11px; overflow-x: auto;">
+                                        <code>ffmpeg -i clip.mp4 -vf "crop=ih*9/16:ih,scale=1080:1920" -c:a copy short.mp4</code>
+                                    </div>
                                 </div>
                             </div>
                             <div class="col-md-6">
                                 <div class="p-3 border rounded-3 bg-light h-100">
                                     <h6 class="fw-bold text-dark mb-1">Method B: Blurred Background Stack</h6>
-                                    <p class="small text-secondary mb-0">Place the horizontal clip in the center and fill the top and bottom with a blurred, zoomed version of the same video.</p>
+                                    <p class="small text-secondary mb-2">Keep the full horizontal widescreen action centered over a blurred vertical background.</p>
+                                    <div class="bg-dark text-light p-2 rounded font-monospace" style="font-size: 11px; overflow-x: auto;">
+                                        <code>ffmpeg -i clip.mp4 -lavfi "[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=20:5[bg];[0:v]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2" -c:a copy short_blur.mp4</code>
+                                    </div>
                                 </div>
                             </div>
                         </div>

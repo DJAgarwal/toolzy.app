@@ -12,6 +12,99 @@
 
     <!-- Articles Grid -->
     <div class="row g-4">
+        <!-- What Is MCP (Model Context Protocol)? -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI Protocols &amp; Integration</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="text-dark text-decoration-none hover-link">
+                            What Is MCP (Model Context Protocol)? Build Your First MCP Server
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Learn how MCP connects AI models and coding agents to databases, APIs, and local tools—plus build a working Python MCP server with FastMCP.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/what-is-mcp-model-context-protocol-explained') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What Is RAG (Retrieval-Augmented Generation)? -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-info-subtle text-info rounded-pill px-2.5 py-1 small">AI Architecture &amp; Search</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="text-dark text-decoration-none hover-link">
+                            What Is RAG? Vector Databases &amp; RAG vs. Fine-Tuning Explained
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Master Retrieval-Augmented Generation architecture, chunking, pgvector vs. Chroma, RAG vs. fine-tuning, and build a 100% local RAG app with Ollama.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/what-is-rag-retrieval-augmented-generation-explained') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Best Free AI Coding Assistants and Agents in 2026 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-success-subtle text-success rounded-pill px-2.5 py-1 small">AI Coding &amp; Productivity</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="text-dark text-decoration-none hover-link">
+                            Best Free AI Coding Assistants and Agents in 2026 (Complete Comparison)
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Compare GitHub Copilot Free, Cursor, Windsurf, Continue.dev, Cline, Gemini CLI, and Aider—plus set up an unlimited free local coding assistant.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/best-free-ai-coding-assistants-and-agents') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- AI Agents Explained (Newest) -->
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
@@ -52,7 +145,7 @@
                         <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI &amp; Machine Learning</span>
                     </div>
                     <h2 class="card-title h5 fw-bold mb-3">
-                        <a href="{{ url('/blog/llm-quantization-gguf-q4-k-m-explained') }}" class="text-dark text-decoration-none hover-link">
+                        <a href="{{ url('/blog/what-is-llm-quantization') }}" class="text-dark text-decoration-none hover-link">
                             What Is LLM Quantization? Run Powerful AI Models With Less RAM
                         </a>
                     </h2>
@@ -66,7 +159,7 @@
                             </div>
                             <span class="small text-muted font-weight-medium">Toolzy Team</span>
                         </div>
-                        <a href="{{ url('/blog/llm-quantization-gguf-q4-k-m-explained') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                        <a href="{{ url('/blog/what-is-llm-quantization') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
                             Read Article <i class="bi bi-arrow-right ms-1"></i>
                         </a>
                     </div>

@@ -112,7 +112,7 @@ class BlogSeeder extends Seeder
                 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
             ],
             [
-                'page_name' => 'blog/llm-quantization-gguf-q4-k-m-explained',
+                'page_name' => 'blog/what-is-llm-quantization',
                 'meta_title' => 'What Is LLM Quantization? Run AI Models With Less RAM | Toolzy',
                 'meta_description' => 'Learn what LLM quantization is, how 4-bit and 8-bit models work, what GGUF and Q4_K_M mean, and how to run quantized AI models locally using Ollama.',
                 'meta_keywords' => 'LLM quantization, GGUF, Q4_K_M, Quantized AI models, 4-bit vs 8-bit quantization, Run LLM locally, AI model RAM requirements, Local LLM, GGUF quantization, Ollama quantized models, Reduce LLM memory usage',
@@ -121,14 +121,14 @@ class BlogSeeder extends Seeder
                     '@graph' => [
                         [
                             '@type' => 'BlogPosting',
-                            '@id' => url('/blog/llm-quantization-gguf-q4-k-m-explained'),
-                            'url' => url('/blog/llm-quantization-gguf-q4-k-m-explained'),
+                            '@id' => url('/blog/what-is-llm-quantization'),
+                            'url' => url('/blog/what-is-llm-quantization'),
                             'headline' => 'What Is LLM Quantization? Run Powerful AI Models With Less RAM',
                             'description' => 'Learn what LLM quantization is, how 4-bit and 8-bit models work, what GGUF and Q4_K_M mean, and how to run quantized AI models locally using Ollama.',
                             'inLanguage' => 'en',
                             'keywords' => 'LLM quantization, GGUF, Q4_K_M, Quantized AI models, 4-bit vs 8-bit quantization, Run LLM locally, AI model RAM requirements, Local LLM, GGUF quantization, Ollama quantized models, Reduce LLM memory usage',
                             'articleSection' => 'AI & Machine Learning',
-                            'mainEntityOfPage' => url('/blog/llm-quantization-gguf-q4-k-m-explained'),
+                            'mainEntityOfPage' => url('/blog/what-is-llm-quantization'),
                             'author' => [
                                 '@type' => 'Organization',
                                 'name' => 'Toolzy Team',
@@ -160,7 +160,7 @@ class BlogSeeder extends Seeder
                                     '@type' => 'ListItem',
                                     'position' => 3,
                                     'name' => 'What Is LLM Quantization? Run Powerful AI Models With Less RAM',
-                                    'item' => url('/blog/llm-quantization-gguf-q4-k-m-explained')
+                                    'item' => url('/blog/what-is-llm-quantization')
                                 ]
                             ]
                         ],
@@ -672,16 +672,347 @@ class BlogSeeder extends Seeder
                     ]
                 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
             ],
+            [
+                'page_name' => 'blog/what-is-mcp-model-context-protocol-explained',
+                'meta_title' => 'What Is MCP (Model Context Protocol)? How It Works & Python Server Guide | Toolzy',
+                'meta_description' => 'Learn what Model Context Protocol (MCP) is, how hosts, clients, servers, tools, resources, and prompts work, and build your first Python MCP server step by step.',
+                'meta_keywords' => 'what is MCP, Model Context Protocol explained, build MCP server python, FastMCP tutorial, MCP vs REST API, MCP vs function calling, MCP tools resources prompts, Cursor MCP, Claude MCP server',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'BlogPosting',
+                            '@id' => url('/blog/what-is-mcp-model-context-protocol-explained'),
+                            'url' => url('/blog/what-is-mcp-model-context-protocol-explained'),
+                            'headline' => 'What Is MCP (Model Context Protocol)? How It Works and How to Build Your First MCP Server',
+                            'description' => 'Learn what Model Context Protocol (MCP) is, how hosts, clients, servers, tools, resources, and prompts work, and build your first Python MCP server step by step.',
+                            'inLanguage' => 'en',
+                            'keywords' => 'what is MCP, Model Context Protocol explained, build MCP server python, FastMCP tutorial, MCP vs REST API, MCP vs function calling',
+                            'articleSection' => 'AI Protocols & Integration',
+                            'mainEntityOfPage' => url('/blog/what-is-mcp-model-context-protocol-explained'),
+                            'author' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy Team',
+                                'url' => url('/')
+                            ],
+                            'publisher' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy',
+                                'url' => url('/'),
+                                'logo' => url('/images/logo.webp')
+                            ]
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 1,
+                                    'name' => 'Home',
+                                    'item' => url('/')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 2,
+                                    'name' => 'Blog',
+                                    'item' => url('/blog')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 3,
+                                    'name' => 'What Is MCP (Model Context Protocol)?',
+                                    'item' => url('/blog/what-is-mcp-model-context-protocol-explained')
+                                ]
+                            ]
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is Model Context Protocol (MCP) in simple terms?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'MCP is an open standard that acts like a universal connector between AI applications and external tools, APIs, or data sources. Instead of writing custom integration code for every AI tool, you build one MCP server and reuse it across any MCP-compatible host.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Does MCP replace REST APIs or GraphQL?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'No. REST and GraphQL APIs remain the backbone for web, mobile, and backend services. MCP sits between AI hosts and those services so models can discover tools, schemas, and prompt templates uniformly.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is MCP only for Anthropic\'s Claude?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'No. While Anthropic introduced MCP, it is an open specification adopted across major AI IDEs and agent SDKs—including Cursor, VS Code, Windsurf, OpenAI Agents SDK, LangGraph, and open-source local agent tools.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is the difference between MCP Tools, Resources, and Prompts?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Tools are model-controlled executable functions. Resources are application-controlled read-only data (such as files, logs, or schemas) attached to context. Prompts are user-controlled reusable workflow templates triggered from the host UI.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Why should stdio MCP servers avoid printing to stdout?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'In local stdio transport, the MCP host reads JSON-RPC messages directly from the server stdout stream. Any plain debug text printed to stdout corrupts the JSON-RPC stream and breaks the connection—always log to stderr instead.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Are third-party MCP servers safe to install?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Only if you inspect their source code or use verified official publishers. An untrusted MCP server executes with your local permissions or API keys and could exfiltrate data or inject malicious instructions via tool descriptions.'
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'blog/what-is-rag-retrieval-augmented-generation-explained',
+                'meta_title' => 'What Is RAG (Retrieval-Augmented Generation)? Vector DBs & RAG vs. Fine-Tuning | Toolzy',
+                'meta_description' => 'Learn how Retrieval-Augmented Generation (RAG) works, chunking and vector embeddings, pgvector vs Chroma vs Qdrant, RAG vs fine-tuning, and build a local RAG pipeline with Ollama.',
+                'meta_keywords' => 'what is RAG in AI, Retrieval-Augmented Generation explained, RAG vs fine tuning, vector database explained, pgvector vs chroma, local RAG Ollama ChromaDB, hybrid search BM25 RAG',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'BlogPosting',
+                            '@id' => url('/blog/what-is-rag-retrieval-augmented-generation-explained'),
+                            'url' => url('/blog/what-is-rag-retrieval-augmented-generation-explained'),
+                            'headline' => 'What Is RAG (Retrieval-Augmented Generation)? Architecture, Vector Databases, and RAG vs. Fine-Tuning',
+                            'description' => 'Learn how Retrieval-Augmented Generation (RAG) works, chunking and vector embeddings, pgvector vs Chroma vs Qdrant, RAG vs fine-tuning, and build a local RAG pipeline with Ollama.',
+                            'inLanguage' => 'en',
+                            'keywords' => 'what is RAG in AI, Retrieval-Augmented Generation explained, RAG vs fine tuning, vector database explained, local RAG Ollama ChromaDB',
+                            'articleSection' => 'AI Architecture & Search',
+                            'mainEntityOfPage' => url('/blog/what-is-rag-retrieval-augmented-generation-explained'),
+                            'author' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy Team',
+                                'url' => url('/')
+                            ],
+                            'publisher' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy',
+                                'url' => url('/'),
+                                'logo' => url('/images/logo.webp')
+                            ]
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 1,
+                                    'name' => 'Home',
+                                    'item' => url('/')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 2,
+                                    'name' => 'Blog',
+                                    'item' => url('/blog')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 3,
+                                    'name' => 'What Is RAG (Retrieval-Augmented Generation)?',
+                                    'item' => url('/blog/what-is-rag-retrieval-augmented-generation-explained')
+                                ]
+                            ]
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is RAG in AI in simple terms?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'RAG (Retrieval-Augmented Generation) is a technique that looks up relevant snippets from your own documents or databases first and supplies them to an LLM before it writes an answer, keeping responses accurate, current, and grounded in verifiable sources.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'When should I choose RAG instead of fine-tuning?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Choose RAG whenever your knowledge changes frequently, contains private company records, or requires source citations. Choose fine-tuning when you want to teach the model a consistent writing tone, specialized output structure, or domain-specific style.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Do I need a dedicated vector database like Pinecone for RAG?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Not always. If your app already uses PostgreSQL, the pgvector extension handles vector storage alongside your relational tables and permissions. For local prototypes, embedded stores like Chroma or LanceDB work with zero server setup.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can RAG completely eliminate AI hallucinations?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'RAG dramatically reduces hallucinations by anchoring answers to retrieved text, but does not eliminate them 100%—especially if retrieval pulls irrelevant chunks. Combining hybrid search, reranking, strict grounding prompts, and citations minimizes errors.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is hybrid search in RAG?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Hybrid search combines semantic vector similarity (great for synonyms and concepts) with lexical keyword matching like BM25 (great for exact product codes, names, and error strings), merging both rankings to retrieve more reliable context.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can I run a complete RAG system locally without paying for APIs?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes. You can pair local embedding models (like nomic-embed-text) and local LLMs (like Llama 3.2 or Qwen) in Ollama with an embedded vector store like ChromaDB or LanceDB for 100% offline, zero-cost RAG.'
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'blog/best-free-ai-coding-assistants-and-agents',
+                'meta_title' => 'Best Free AI Coding Assistants and Agents in 2026: Developer Comparison | Toolzy',
+                'meta_description' => 'Compare the best free AI coding assistants and agents in 2026—GitHub Copilot Free, Cursor, Windsurf, Continue.dev, Cline, Gemini CLI, Aider, and unlimited local Ollama setups.',
+                'meta_keywords' => 'best free AI coding assistant, free AI coding agents 2026, Cursor free vs Copilot free, Continue.dev Ollama, Cline VS Code, Gemini CLI, Aider coding agent, vibe coding guide, free local coding LLM',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'BlogPosting',
+                            '@id' => url('/blog/best-free-ai-coding-assistants-and-agents'),
+                            'url' => url('/blog/best-free-ai-coding-assistants-and-agents'),
+                            'headline' => 'Best Free AI Coding Assistants and Agents in 2026: Complete Developer Comparison',
+                            'description' => 'Compare the best free AI coding assistants and agents in 2026—GitHub Copilot Free, Cursor, Windsurf, Continue.dev, Cline, Gemini CLI, Aider, and unlimited local Ollama setups.',
+                            'inLanguage' => 'en',
+                            'keywords' => 'best free AI coding assistant, free AI coding agents 2026, Cursor free vs Copilot free, Continue.dev Ollama, Cline VS Code, vibe coding',
+                            'articleSection' => 'AI Coding & Productivity',
+                            'mainEntityOfPage' => url('/blog/best-free-ai-coding-assistants-and-agents'),
+                            'author' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy Team',
+                                'url' => url('/')
+                            ],
+                            'publisher' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy',
+                                'url' => url('/'),
+                                'logo' => url('/images/logo.webp')
+                            ]
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 1,
+                                    'name' => 'Home',
+                                    'item' => url('/')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 2,
+                                    'name' => 'Blog',
+                                    'item' => url('/blog')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 3,
+                                    'name' => 'Best Free AI Coding Assistants and Agents in 2026',
+                                    'item' => url('/blog/best-free-ai-coding-assistants-and-agents')
+                                ]
+                            ]
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is the best completely free AI coding assistant with no monthly limits?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'For truly unlimited usage with zero subscription or API fees, the best combination is an open-source extension like Continue.dev or Aider connected to local coding models (such as qwen2.5-coder) running on your own PC via Ollama.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is Cursor free to use in 2026?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes, Cursor offers a free Hobby tier with a limited monthly allowance of completions and agent requests. Heavy daily agent users typically hit the free cap quickly, while casual or weekend developers can get solid value from it.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is the difference between an AI coding assistant and an AI coding agent?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'A basic coding assistant provides inline autocomplete or answers questions in a chat sidebar. A coding agent can search your repository, modify multiple files, run terminal commands and tests, inspect errors, and iterate until the task passes.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can a laptop with 16 GB of RAM run a local AI coding assistant?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes. Running a 1.5B-3B quantized model for inline autocomplete uses roughly 1-2.5 GB of memory, and a 7B Q4_K_M coding model like qwen2.5-coder:7b fits comfortably on a 16 GB machine for local chat and refactoring.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is vibe coding safe for production apps?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Vibe coding is great for fast prototypes and MVPs, but shipping unreviewed AI-generated code directly to production is risky. Always review diffs, validate authentication and database queries, and run automated tests before deploying.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'How do I protect private source code when using AI coding tools?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Check whether your cloud tool enables privacy/zero-data-retention mode, use .aiignore or .cursorignore to exclude .env secrets, or run local models through Ollama so code never leaves your device.'
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
         ];
 
         $urls = [];
         StaticPage::withoutEvents(function () use ($posts, &$urls) {
+            StaticPage::where('page_name', 'blog/llm-quantization-gguf-q4-k-m-explained')->delete();
+            \Illuminate\Support\Facades\Cache::forget('metadata_blog/llm-quantization-gguf-q4-k-m-explained');
+
             foreach ($posts as $post) {
                 StaticPage::updateOrCreate(
                     ['page_name' => $post['page_name']],
                     $post
                 );
-                
+                \Illuminate\Support\Facades\Cache::forget('metadata_' . $post['page_name']);
+
                 $urls[] = url('/' . $post['page_name']);
             }
         });
