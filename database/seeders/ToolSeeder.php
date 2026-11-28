@@ -2405,7 +2405,7 @@ class ToolSeeder extends Seeder
             ],
             [
                 'page_name' => 'word-by-word-video-caption-generator',
-                'category' => 'Media & Downloader Tools',
+                'category' => 'AI Tools',
                 'meta_title' => 'Free AI Word-by-Word Video Caption Generator - Auto Subtitles for Reels & TikTok | Toolzy',
                 'meta_description' => 'Create viral word-by-word animated captions for TikTok, Instagram Reels, and YouTube Shorts 100% free in your browser. Powered by local Whisper AI with dynamic yellow word highlighting, zero video uploads, and no watermarks.',
                 'meta_keywords' => 'ai caption generator, word by word captions, auto subtitle generator, viral video subtitles, tiktok captions, instagram reels subtitles, youtube shorts captions, animated captions online, dynamic subtitle generator, yellow highlight captions, speech to text video subtitles, free auto captions no watermark, private video captioning, whisper ai online, burn subtitles into mp4',
@@ -2536,6 +2536,353 @@ class ToolSeeder extends Seeder
                     ]
                 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
             ],
+            [
+                'page_name' => 'rag-chunking-llm-tokenizer-workbench',
+                'category' => 'AI Tools',
+                'meta_title' => 'RAG Chunking Visualizer, LLM Tokenizer & Context Budget Workbench | Toolzy',
+                'meta_description' => 'Free client-side RAG chunking visualizer, multi-model LLM tokenizer, prompt-caching cost calculator, and MCP context window budget analyzer. Export JSON/JSONL with zero uploads.',
+                'meta_keywords' => 'RAG chunking visualizer, LLM tokenizer, token counter, prompt caching cost calculator, context window budget, MCP tool schema tokens, JSONL chunk export',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/rag-chunking-llm-tokenizer-workbench'),
+                            'name' => 'RAG Chunking Visualizer, LLM Tokenizer & Context Budget Workbench | Toolzy',
+                            'url' => url('/tools/rag-chunking-llm-tokenizer-workbench'),
+                            'description' => 'Free client-side RAG chunking visualizer, multi-model LLM tokenizer, prompt-caching cost calculator, and MCP context window budget analyzer.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/rag-chunking-llm-tokenizer-workbench')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'RAG Chunking & LLM Tokenizer Workbench', 'item' => url('/tools/rag-chunking-llm-tokenizer-workbench')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'RAG Chunking Visualizer & LLM Tokenizer Workbench',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Does this tokenizer and chunking workbench send my prompts or documents to any server?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. Everything executes 100% locally inside your browser using JavaScript. Your documentation and code snippets never leave your device.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'What is the best chunking strategy for RAG pipelines?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'For technical docs and Markdown guides, recursive structure-aware splitting with 10-15% overlap and contextual headers delivers stronger retrieval recall than fixed-size slicing.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can I export the generated chunks directly for ChromaDB, pgvector, or Python?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Copy formatted JSON or download a ready-to-ingest .jsonl file containing chunk text, section headers, and token counts.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'sql-explain-analyze-visualizer',
+                'category' => 'Advanced Developer Tools',
+                'meta_title' => 'SQL EXPLAIN ANALYZE Visualizer & Query Bottleneck Analyzer | Toolzy',
+                'meta_description' => 'Visualize PostgreSQL and MySQL EXPLAIN ANALYZE plans as an interactive execution tree. Detect sequential scans, disk sort spills, row estimate skew, and generate CREATE INDEX fixes.',
+                'meta_keywords' => 'SQL EXPLAIN ANALYZE visualizer, PostgreSQL explain json viewer, MySQL explain analyzer, seq scan index recommendation, query execution plan tree',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/sql-explain-analyze-visualizer'),
+                            'name' => 'SQL EXPLAIN ANALYZE Visualizer & Query Bottleneck Analyzer | Toolzy',
+                            'url' => url('/tools/sql-explain-analyze-visualizer'),
+                            'description' => 'Visualize PostgreSQL and MySQL EXPLAIN ANALYZE plans as an interactive tree and detect sequential scans, disk spills, and row skew.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/sql-explain-analyze-visualizer')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'SQL EXPLAIN ANALYZE Visualizer', 'item' => url('/tools/sql-explain-analyze-visualizer')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'SQL EXPLAIN ANALYZE Visualizer',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Which EXPLAIN formats are supported?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'PostgreSQL EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON), PostgreSQL plain-text EXPLAIN ANALYZE, MySQL EXPLAIN FORMAT=JSON, and MySQL tabular EXPLAIN output.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is my SQL plan or table schema uploaded to Toolzy servers?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Never. All parsing, bottleneck detection, and index recommendation logic runs entirely in your browser.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'video-silence-remover-smart-clipper',
+                'category' => 'Media & Downloader Tools',
+                'meta_title' => 'Free Video Silence Remover & 9:16 Smart Clip Studio (No Watermark) | Toolzy',
+                'meta_description' => 'Automatically detect and cut silent pauses from MP4, MOV, and WebM videos 100% in your browser using Web Audio API and FFmpeg.wasm. Export clean MP4s or 9:16 Shorts with zero watermarks.',
+                'meta_keywords' => 'video silence remover online, remove dead air from video free, auto jump cut video browser, ffmpeg wasm video clipper, 16:9 to 9:16 blurred background shorts',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/video-silence-remover-smart-clipper'),
+                            'name' => 'Free Video Silence Remover & 9:16 Smart Clip Studio | Toolzy',
+                            'url' => url('/tools/video-silence-remover-smart-clipper'),
+                            'description' => 'Automatically cut silent pauses from videos 100% in your browser using Web Audio API and FFmpeg.wasm with zero watermarks.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/video-silence-remover-smart-clipper')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'Video Silence Remover & Smart Clipper', 'item' => url('/tools/video-silence-remover-smart-clipper')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Video Silence Remover & 9:16 Smart Clip Studio',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'MultimediaApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Are my videos uploaded to a cloud server?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. Audio decoding, waveform silence detection, and FFmpeg WebAssembly MP4 rendering all execute locally inside your browser sandbox.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Does this tool add watermarks to exported MP4s?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Never. Every exported MP4 clip is 100% clean and watermark-free, completely free with no account required.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'local-browser-rag-pdf-search',
+                'category' => 'AI Tools',
+                'meta_title' => 'Private In-Browser PDF & Document RAG Search Engine (Offline + Ollama) | Toolzy',
+                'meta_description' => 'Index and search private PDFs, Markdown, and text docs 100% locally in your browser with BM25 + MiniLM vector embeddings via RRF and optional local Ollama Q&A.',
+                'meta_keywords' => 'in-browser RAG PDF search, chat with PDF offline browser, local vector search Transformers.js, hybrid BM25 RRF search, Ollama browser RAG',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/local-browser-rag-pdf-search'),
+                            'name' => 'Private In-Browser PDF & Document RAG Search Engine | Toolzy',
+                            'url' => url('/tools/local-browser-rag-pdf-search'),
+                            'description' => 'Index and search private PDFs and docs 100% locally in your browser with hybrid BM25 + neural embeddings and optional Ollama Q&A.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/local-browser-rag-pdf-search')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'Private In-Browser RAG PDF Search', 'item' => url('/tools/local-browser-rag-pdf-search')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Private In-Browser PDF & Document RAG Search Engine',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Do my PDFs or private documents ever leave my browser?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. PDF parsing, chunking, BM25 indexing, and optional neural embeddings all run locally inside your browser tab.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'How do I connect my local Ollama server to answer questions?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Run Ollama locally on port 11434 (with OLLAMA_ORIGINS="*" if needed for browser CORS), enter your model name, and click Ask Local Ollama.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'docker-nginx-security-linter',
+                'category' => 'Advanced Developer Tools',
+                'meta_title' => 'Dockerfile, Docker Compose & Nginx Security Linter | Toolzy',
+                'meta_description' => 'Audit Dockerfile, docker-compose.yml, and nginx.conf files in your browser for root users, leaked secrets, exposed DB ports, weak TLS, and missing security headers.',
+                'meta_keywords' => 'Dockerfile security linter, docker-compose security checker, nginx.conf security audit, HSTS CSP header checker, container hardening tool',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/docker-nginx-security-linter'),
+                            'name' => 'Dockerfile, Docker Compose & Nginx Security Linter | Toolzy',
+                            'url' => url('/tools/docker-nginx-security-linter'),
+                            'description' => 'Client-side security and performance linter for Dockerfile, docker-compose.yml, and nginx.conf.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/docker-nginx-security-linter')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'Docker & Nginx Security Linter', 'item' => url('/tools/docker-nginx-security-linter')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'Dockerfile, Docker Compose & Nginx Security Linter',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'DeveloperApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is it safe to paste internal Dockerfiles or Nginx configs here?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. All parsing and security checks execute 100% client-side in your browser with zero server transmission.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Why should database ports in docker-compose.yml use 127.0.0.1?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Binding 5432:5432 exposes the port on 0.0.0.0 across all interfaces; binding 127.0.0.1:5432:5432 restricts access strictly to localhost.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
+                'page_name' => 'pdf-pii-redactor-ocr-sanitizer',
+                'category' => 'PDF & Document Tools',
+                'meta_title' => 'Free Offline PDF PII Redactor & OCR Sanitizer (No Upload) | Toolzy',
+                'meta_description' => 'Permanently redact emails, phones, SSNs, credit cards, and API keys from PDFs 100% in your browser. Supports Tesseract.js OCR for scanned PDFs and irreversibly rasterizes pages with metadata stripped.',
+                'meta_keywords' => 'redact PDF offline free, PDF PII redactor no upload, permanent PDF blackout tool, PDF OCR redaction browser, strip PDF metadata',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'WebPage',
+                            '@id' => url('/tools/pdf-pii-redactor-ocr-sanitizer'),
+                            'name' => 'Free Offline PDF PII Redactor & OCR Sanitizer | Toolzy',
+                            'url' => url('/tools/pdf-pii-redactor-ocr-sanitizer'),
+                            'description' => 'Permanently redact PII and secrets from digital or scanned PDFs 100% in-browser with irreversible pixel rasterization and metadata stripping.',
+                            'inLanguage' => 'en',
+                            'mainEntityOfPage' => url('/tools/pdf-pii-redactor-ocr-sanitizer')
+                        ],
+                        [
+                            '@type' => 'Organization',
+                            'name' => 'Toolzy',
+                            'url' => url('/'),
+                            'logo' => url('/images/logo.webp')
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+                                ['@type' => 'ListItem', 'position' => 2, 'name' => 'Tools', 'item' => url('/tools')],
+                                ['@type' => 'ListItem', 'position' => 3, 'name' => 'PDF PII Redactor & OCR Sanitizer', 'item' => url('/tools/pdf-pii-redactor-ocr-sanitizer')]
+                            ]
+                        ],
+                        [
+                            '@type' => 'SoftwareApplication',
+                            'name' => 'PDF PII Redactor & OCR Sanitizer',
+                            'operatingSystem' => 'All',
+                            'applicationCategory' => 'BusinessApplication',
+                            'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD']
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Can someone copy-paste or uncover the text underneath the black boxes?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'No. Toolzy renders each page into pixels, paints permanent black pixels over every redacted box, and exports a flattened PDF with zero underlying text layer or metadata.']
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Does it work on scanned PDFs or photos saved as PDF?',
+                                    'acceptedAnswer' => ['@type' => 'Answer', 'text' => 'Yes. Click Run Browser OCR on Page to run Tesseract.js optical character recognition directly in your browser or draw manual blackout boxes directly on the canvas.']
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
         ];
         $urls = [];
         \App\Models\Tool::withoutEvents(function () use ($pages, &$urls) {
@@ -2544,8 +2891,10 @@ class ToolSeeder extends Seeder
                     ['page_name' => $page['page_name']],
                     $page
                 );
+                \Illuminate\Support\Facades\Cache::forget('metadata_' . $page['page_name']);
                 $urls[] = url('/tools/' . $page['page_name']);
             }
+            \Illuminate\Support\Facades\Cache::forget(\App\Models\Tool::HOME_INDEX_CACHE_KEY);
         });
 
         if (!empty($urls)) {

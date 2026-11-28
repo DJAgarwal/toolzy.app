@@ -18,7 +18,10 @@ class ToolsController extends Controller
     public function index()
     {
         $data = PageHelper::pageMetadataAndBreadcrumbs('tools');
-        $tools = Tool::all()->groupBy('category');
+        $categoryOrder = array_flip((array) trans('categories'));
+        $tools = Tool::all()
+            ->groupBy('category')
+            ->sortBy(fn ($items, $category) => $categoryOrder[$category] ?? PHP_INT_MAX);
         return response()->view('static.tools', array_merge($data, ['tools' => $tools]))->header('Content-Type', 'text/html; charset=UTF-8');
     }
 }

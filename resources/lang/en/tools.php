@@ -1124,5 +1124,161 @@ return [
                 'answer' => 'Yes, Toolzy is 100% free with zero watermarks, no limits, no credit card requirements, and no account sign-up needed. You get a clean, high-definition MP4 with hardcoded subtitles ready for publishing.'
             ]
         ]
+    ],
+    'rag-chunking-llm-tokenizer-workbench' => [
+        'question' => 'What Is the RAG Chunking Visualizer, LLM Tokenizer & Context Budget Workbench?',
+        'description' => [
+            'Toolzy’s RAG Chunking Visualizer & LLM Tokenizer Workbench is a free, 100% client-side engineering tool designed for developers building Retrieval-Augmented Generation (RAG) pipelines, AI agents, and MCP integrations.',
+            'Instead of guessing how a Markdown guide, policy document, or source code file will split inside your vector database, you can interactively test recursive structure-aware, sentence-boundary, and fixed-token chunking strategies, inspect exact overlap boundaries, prepend contextual chunk headers, and export clean JSON or JSONL payloads.',
+            'Alongside chunk visualization, the workbench calculates multi-model API costs across GPT-4o, Claude Sonnet, Gemini 2.5, DeepSeek-V3, and local Ollama ($0), including prompt-caching savings and an interactive Context Window Budget meter that factors in system prompts, MCP tool schema tax, and turn history.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Does this tokenizer and chunking workbench send my prompts or documents to any server?',
+                'answer' => 'No. Everything executes 100% locally inside your browser using JavaScript. Your proprietary documentation, code snippets, and JSON schemas never leave your device.'
+            ],
+            [
+                'question' => 'What is the best chunking strategy for RAG pipelines?',
+                'answer' => 'For technical documentation, Markdown guides, and knowledge bases, recursive structure-aware splitting (respecting headings and paragraphs before word boundaries) with 10–15% overlap and contextual source headers consistently delivers stronger retrieval recall than naive fixed-size slicing.'
+            ],
+            [
+                'question' => 'What is MCP tool schema context tax?',
+                'answer' => 'Every tool or MCP server enabled for an AI agent injects its name, description, and JSON input schema into the system context on every turn. Enabling 15+ tools can consume over 3,000 tokens before the user even asks a question.'
+            ],
+            [
+                'question' => 'Can I export the generated chunks directly for ChromaDB, pgvector, or Python?',
+                'answer' => 'Yes. You can copy the chunks as formatted JSON or download a ready-to-ingest .jsonl file containing chunk text, section headers, token counts, and character counts.'
+            ]
+        ]
+    ],
+    'sql-explain-analyze-visualizer' => [
+        'question' => 'What Is the SQL EXPLAIN ANALYZE Visualizer & Bottleneck Analyzer?',
+        'description' => [
+            'Toolzy’s SQL EXPLAIN ANALYZE Visualizer turns dense PostgreSQL and MySQL query execution plans into an interactive, color-coded visual tree so you can pinpoint slow database queries in seconds.',
+            'Whether you paste PostgreSQL EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON), plain-text EXPLAIN ANALYZE output, or MySQL FORMAT=JSON / tabular EXPLAIN output, the analyzer automatically highlights hot nodes, sequential or full table scans, external disk sort spills, and severe planner row-estimate miscalculations.',
+            'For every detected bottleneck, the tool generates concrete remediation advice—including copy-ready CREATE INDEX statements and ANALYZE commands—100% client-side with zero database credentials or server uploads required.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Which EXPLAIN formats are supported?',
+                'answer' => 'The visualizer parses PostgreSQL EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON), PostgreSQL plain-text EXPLAIN ANALYZE trees, MySQL 8+ EXPLAIN ANALYZE trees, MySQL EXPLAIN FORMAT=JSON, and MySQL tabular EXPLAIN output.'
+            ],
+            [
+                'question' => 'Why does row estimate skew matter in EXPLAIN ANALYZE?',
+                'answer' => 'When the query planner estimates 50 rows but actual execution returns 15,000 rows, it often chooses a slow Nested Loop join instead of a Hash Join. Running ANALYZE on affected tables refreshes statistics and fixes the plan.'
+            ],
+            [
+                'question' => 'What does an External Merge Disk sort mean in PostgreSQL?',
+                'answer' => 'It means your ORDER BY or DISTINCT dataset exceeded the session work_mem limit and spilled temporary sort files to disk. Adding a matching B-tree index or increasing work_mem eliminates disk I/O.'
+            ],
+            [
+                'question' => 'Is my SQL plan or table schema uploaded to Toolzy servers?',
+                'answer' => 'Never. All parsing, bottleneck detection, and index recommendation logic runs entirely in your browser.'
+            ]
+        ]
+    ],
+    'video-silence-remover-smart-clipper' => [
+        'question' => 'What Is the In-Browser Video Silence Remover & 9:16 Smart Clip Studio?',
+        'description' => [
+            'Toolzy’s Video Silence Remover & Smart Clip Studio automatically detects and cuts dead air, awkward pauses, and silent gaps from tutorials, talking-head videos, podcasts, and gameplay clips—100% inside your browser.',
+            'Using Web Audio API RMS decibel analysis, you see a live color-coded waveform highlighting kept speech (green) versus removed silence (red) as you tune decibel threshold, minimum pause length, and natural speech padding.',
+            'When ready, local FFmpeg WebAssembly trims and concatenates every active segment—and optionally converts horizontal 16:9 video into vertical 9:16 Reels, TikTok, or YouTube Shorts with either center cropping or a blurred background stack—with zero server uploads and zero watermarks.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Are my videos uploaded to a cloud server?',
+                'answer' => 'No. Audio decoding, waveform silence detection, and FFmpeg WebAssembly MP4 rendering all execute locally inside your browser sandbox.'
+            ],
+            [
+                'question' => 'Does this tool add watermarks to exported MP4s?',
+                'answer' => 'Never. Every exported MP4 clip is 100% clean and watermark-free, completely free with no account required.'
+            ],
+            [
+                'question' => 'How do I prevent speech cuts from sounding too abrupt?',
+                'answer' => 'Increase the Speech Padding slider (around 100–160 ms) to preserve brief natural breaths before and after spoken phrases, and adjust Min Silence Duration to skip short mid-sentence pauses.'
+            ],
+            [
+                'question' => 'Can I convert 16:9 gameplay or YouTube videos into 9:16 Shorts at the same time?',
+                'answer' => 'Yes. Choose either "9:16 Vertical Center Crop" or "9:16 Vertical Blurred Stack" in Output Framing to reformat and trim silence in a single export.'
+            ]
+        ]
+    ],
+    'local-browser-rag-pdf-search' => [
+        'question' => 'What Is the In-Browser Private PDF & Document RAG Search Engine?',
+        'description' => [
+            'Toolzy’s In-Browser Private RAG Engine lets you index PDFs, Markdown files, text notes, and JSON documents strictly inside browser memory—giving you instant semantic and keyword search without uploading confidential files to any cloud AI.',
+            'Out of the box, it runs a fast 0-MB BM25 lexical search engine; with one click, you can also enable in-browser neural vector embeddings (all-MiniLM-L6-v2 via ONNX WebAssembly) for true Hybrid Search combining BM25 and Cosine Similarity through Reciprocal Rank Fusion (RRF).',
+            'If you run Ollama locally on your computer (http://localhost:11434), you can also synthesize grounded answers with source citations completely offline—or copy the assembled RAG prompt for any LLM.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Do my PDFs or private documents ever leave my browser?',
+                'answer' => 'No. PDF parsing (via pdf.js), chunking, BM25 indexing, and optional neural embeddings all run locally inside your browser tab.'
+            ],
+            [
+                'question' => 'Why does this tool combine BM25 and neural embeddings with RRF?',
+                'answer' => 'BM25 excels at exact error codes, product SKUs, and acronyms, while neural embeddings understand synonyms and conceptual meaning. Reciprocal Rank Fusion (RRF) merges both rankings so neither exact terms nor paraphrased questions are missed.'
+            ],
+            [
+                'question' => 'How do I connect my local Ollama server to answer questions?',
+                'answer' => 'Ensure Ollama is running locally (and allow browser CORS via OLLAMA_ORIGINS="*" if needed), enter your local model name such as llama3.2, and click "Ask Local Ollama" after retrieving chunks.'
+            ],
+            [
+                'question' => 'Does it work offline?',
+                'answer' => 'BM25 search works 100% offline immediately. Once the optional MiniLM embedding model is cached by your browser, hybrid vector search also works offline.'
+            ]
+        ]
+    ],
+    'docker-nginx-security-linter' => [
+        'question' => 'What Is the Dockerfile, Docker Compose & Nginx Security Linter?',
+        'description' => [
+            'Toolzy’s Dockerfile, Docker Compose & Nginx Security Linter statically audits infrastructure configuration files directly in your browser to catch security vulnerabilities, exposed credentials, and performance pitfalls before deployment.',
+            'It inspects Dockerfiles for root execution, unpinned :latest tags, secrets baked into ENV/ARG layers, piped curl-to-bash commands, world-writable chmod 777 permissions, and broken layer caching; checks docker-compose.yml for privileged containers, docker.sock mounts, and 0.0.0.0-exposed database ports; and verifies nginx.conf for deprecated TLS 1.0/1.1, directory autoindex, and missing HSTS, CSP, X-Frame-Options, and nosniff headers.',
+            'Every audit outputs a 0–100 Security Score, severity-ranked findings with line numbers, and copyable hardened configuration snippets.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Is it safe to paste internal Dockerfiles or Nginx configs here?',
+                'answer' => 'Yes. All parsing and security checks execute 100% client-side in your browser. Zero configuration lines are transmitted to our servers.'
+            ],
+            [
+                'question' => 'Why does running a container as root or mounting docker.sock matter?',
+                'answer' => 'If an application vulnerability allows remote code execution inside a root container—or a container with /var/run/docker.sock mounted—an attacker can escalate privileges or take full control of the host system.'
+            ],
+            [
+                'question' => 'Why should database ports in docker-compose.yml use 127.0.0.1?',
+                'answer' => 'Writing "5432:5432" binds Docker to 0.0.0.0 (every network interface), bypassing UFW firewall rules on many Linux hosts. Binding "127.0.0.1:5432:5432" restricts access strictly to localhost.'
+            ],
+            [
+                'question' => 'What security headers does the Nginx linter check?',
+                'answer' => 'It checks for server_tokens off, modern TLS 1.2/1.3 only, Strict-Transport-Security (HSTS), X-Frame-Options or CSP frame-ancestors, X-Content-Type-Options "nosniff", Content-Security-Policy, hidden dotfile (.env / .git) blocking, HTTP-to-HTTPS 301 redirects, wildcard CORS, and gzip compression.'
+            ]
+        ]
+    ],
+    'pdf-pii-redactor-ocr-sanitizer' => [
+        'question' => 'What Is the Client-Side PDF PII Redactor & OCR Sanitizer?',
+        'description' => [
+            'Toolzy’s PDF PII Redactor & OCR Sanitizer permanently scrubs sensitive personal and confidential data from PDF documents completely inside your browser—with zero file uploads.',
+            'It automatically scans selectable PDF text (and optionally runs in-browser Tesseract.js OCR on scanned image PDFs) to flag email addresses, phone numbers, Luhn-validated credit card numbers, SSNs, IPv4 addresses, API keys/JWTs, and custom keywords or names. You can also drag on any page to draw manual blackout rectangles.',
+            'Unlike naive PDF editors that only draw removable black shapes over live text, Toolzy rasterizes each page into high-DPI canvas pixels with solid opaque blackout regions and strips all PDF author/title metadata before exporting—making redacted information permanently unrecoverable.'
+        ],
+        'faqs' => [
+            [
+                'question' => 'Can someone copy-paste or uncover the text underneath the black boxes?',
+                'answer' => 'No. Toolzy renders each page into pixels, paints permanent black pixels directly over every redacted box, and exports a brand-new flattened PDF with zero underlying text layer or metadata.'
+            ],
+            [
+                'question' => 'Does it work on scanned PDFs or photos saved as PDF?',
+                'answer' => 'Yes. Click "OCR This Page" or "OCR All Pages" to run Tesseract.js optical character recognition directly in your browser and flag PII inside scanned pages, or draw manual blackout boxes directly on the canvas.'
+            ],
+            [
+                'question' => 'Are my tax forms, contracts, or IDs uploaded to a server?',
+                'answer' => 'Never. Every step—PDF rendering, PII regex/Luhn scanning, OCR, pixel rasterization, and metadata stripping—happens strictly inside your browser.'
+            ],
+            [
+                'question' => 'What types of sensitive data are auto-detected?',
+                'answer' => 'The scanner detects emails, phone numbers, Luhn-valid credit cards, SSNs, API keys (sk-, ghp_, AKIA), JWT tokens, optional IPv4 addresses, and any custom words or names you specify.'
+            ]
+        ]
     ]
 ];
