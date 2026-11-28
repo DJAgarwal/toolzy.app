@@ -12,7 +12,131 @@
 
     <!-- Articles Grid -->
     <div class="row g-4">
-        <!-- Trending AI Blog Topics 2026 (Latest) -->
+        <!-- AI Agents Explained (Newest) -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI &amp; Agentic Systems</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/ai-agents-explained-how-they-work') }}" class="text-dark text-decoration-none hover-link">
+                            AI Agents Explained: How They Work and How to Build Your First AI Agent
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Discover what AI agents are, how the iterative agent loop works, key components, leading frameworks, and build a working Python research assistant with tool calling.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/ai-agents-explained-how-they-work') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- What Is LLM Quantization? -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">AI &amp; Machine Learning</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/llm-quantization-gguf-q4-k-m-explained') }}" class="text-dark text-decoration-none hover-link">
+                            What Is LLM Quantization? Run Powerful AI Models With Less RAM
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Demystify GGUF, Q4_K_M, and 4-bit vs 8-bit precision. Learn how quantization compresses model weights by up to 75% to run local AI on ordinary consumer RAM.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/llm-quantization-gguf-q4-k-m-explained') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Run AI Models Locally on Your PC for Free -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-2.5 py-1 small">Local AI &amp; Privacy</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/how-to-run-ai-models-locally-on-pc-free') }}" class="text-dark text-decoration-none hover-link">
+                            How to Run AI Models Locally on Your PC for Free (2026 Guide)
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Discover how to download and run open-weight AI models locally with Ollama and LM Studio. Master hardware specs, GGUF quantization, offline chat, and developer APIs.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/how-to-run-ai-models-locally-on-pc-free') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Make Money With GTA 5 Clips Using AI -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> {{ date('M d, Y') }}</small>
+                        <span class="badge bg-success-subtle text-success rounded-pill px-2.5 py-1 small">AI & Content Creation</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/how-to-make-money-with-gta-5-clips-using-ai') }}" class="text-dark text-decoration-none hover-link">
+                            How to Make Money With GTA 5 Clips Using AI: A Beginner's Guide
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        Learn how to build an automated GTA 5 clipping workflow with Whisper AI, create dynamic word-by-word captions, navigate Rockstar's copyright policy, and monetize gameplay videos.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/how-to-make-money-with-gta-5-clips-using-ai') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trending AI Blog Topics 2026 -->
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
                 <div class="card-body p-4 d-flex flex-column">
