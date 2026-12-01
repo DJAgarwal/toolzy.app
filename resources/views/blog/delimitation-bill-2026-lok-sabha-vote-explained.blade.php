@@ -10,9 +10,9 @@
                     <span class="badge bg-secondary-subtle text-secondary fw-semibold px-3 py-2 rounded-pill">Miscellaneous</span>
                     <span class="badge bg-danger-subtle text-danger fw-semibold px-3 py-2 rounded-pill ms-2">Trending Today</span>
                 </div>
-                <h1 class="display-5 fw-bold mb-4 text-dark lh-sm">Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained</h1>
+                <h1 class="display-5 fw-bold mb-4 text-dark lh-sm">Delimitation Bill 2026 Passes Lok Sabha Vote: 363 Ayes vs. 166 Noes Explained</h1>
                 <p class="lead text-secondary max-width-720 mx-auto mb-4">
-                    India's biggest political story of the day: how the Delimitation and Women's Reservation constitutional package cleared the Lok Sabha with 316 "Ayes" against the 310-vote threshold out of 465 votes cast, what the 850-seat expansion proposes, and what happens next under Article 368.
+                    India's biggest political story of the day: how the Delimitation and Women's Reservation constitutional package cleared the Lok Sabha with 363 "Ayes", 166 "Noes", and 1 abstention (530 total MPs participating), what the 850-seat expansion proposes, and what happens next under Article 368.
                 </p>
                 <div class="d-flex align-items-center justify-content-center text-muted gap-3 small flex-wrap">
                     <span class="d-flex align-items-center"><i class="bi bi-person-circle me-1 text-primary"></i> Toolzy Team</span>
@@ -34,7 +34,7 @@
                     <div>
                         <h5 class="fw-bold mb-2 text-dark">Executive Summary &amp; Vote Breakdown (Dec 1, 2026)</h5>
                         <ul class="mb-0 text-secondary ps-3 small leading-relaxed">
-                            <li><strong>Passed the Lok Sabha Threshold:</strong> Out of <strong>465 total votes cast</strong> in the Lok Sabha division, <strong>310 votes</strong> were needed to clear the two-thirds majority mark of participating members. The bill secured <strong>316 "Yes" (Ayes)</strong> votes—clearing the bar by <strong>6 votes</strong>—with <strong>148 "No" (Noes)</strong> votes and <strong>1 abstention</strong>.</li>
+                            <li><strong>Passed the Lok Sabha Threshold:</strong> Out of <strong>530 MPs participating</strong> in the Lok Sabha division (529 valid Ayes/Noes plus 1 abstention), <strong>353 votes</strong> were needed to clear the two-thirds majority mark of members present and voting. The bill secured <strong>363 "Ayes"</strong> against <strong>166 "Noes"</strong> and <strong>1 abstention</strong>—clearing the threshold by <strong>10 votes</strong>.</li>
                             <li><strong>What the Legislative Package Covers:</strong> The companion bills—including the <em>Constitution (132nd Amendment) Bill, 2026</em>, the <em>Delimitation (Second) Bill, 2026</em>, and the <em>Union Territories Laws (Amendment) Second Bill, 2026</em>—propose a uniform 50% expansion of parliamentary and assembly seats.</li>
                             <li><strong>850-Seat Ceiling &amp; 2051 Freeze:</strong> Raises the Lok Sabha strength ceiling from 550 to <strong>850 seats</strong> while extending the inter-state proportional freeze (anchored to the 1971 Census ratios) until <strong>2051</strong>, alongside enabling the <strong>33% women's reservation quota</strong>.</li>
                             <li><strong>Road Ahead:</strong> Following Lok Sabha passage, the constitutional amendment must still clear the <strong>Rajya Sabha</strong> and secure ratification from at least <strong>50% of State Legislative Assemblies</strong> under Article 368.</li>
@@ -49,8 +49,8 @@
                 <div class="row g-2 small">
                     <div class="col-md-6">
                         <ul class="list-unstyled mb-0">
-                            <li class="mb-2"><a href="#vote-breakdown" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 1. Today's Lok Sabha Vote: 316 Yes Out of 465</a></li>
-                            <li class="mb-2"><a href="#why-310-needed" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 2. Why 310 Votes Were Needed (The Special Majority Math)</a></li>
+                            <li class="mb-2"><a href="#vote-breakdown" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 1. Today's Lok Sabha Vote: 363 Ayes vs. 166 Noes</a></li>
+                            <li class="mb-2"><a href="#why-353-needed" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 2. Why 353 Votes Were Needed (The Special Majority Math)</a></li>
                             <li class="mb-2"><a href="#what-is-in-the-bill" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 3. What Is Inside the Delimitation Bill 2026 Package?</a></li>
                             <li class="mb-2"><a href="#womens-reservation" class="text-decoration-none text-secondary hover-link"><i class="bi bi-chevron-right text-primary me-1"></i> 4. How It Unlocks the 33% Women's Reservation Quota</a></li>
                         </ul>
@@ -74,13 +74,13 @@
                         Even though Toolzy normally focuses on developer utilities and tech explainers, today's top trending headline across India belongs in our <strong>Miscellaneous</strong> desk: the high-stakes parliamentary vote on the <strong>Delimitation Bill 2026</strong> and its companion constitutional amendment in the Lok Sabha.
                     </p>
                     <p>
-                        On <strong>December 1, 2026</strong>, after intense floor debates and fierce opposition pushback, the Lok Sabha voted on the landmark electoral reform package. With <strong>465 MPs participating</strong> and <strong>310 votes required</strong> to pass the threshold, the legislation secured <strong>316 "Yes" votes</strong>—passing a major parliamentary hurdle by a decisive 6-vote margin above the two-thirds requirement.
+                        On <strong>December 1, 2026</strong>, after intense floor debates and fierce opposition pushback, the Lok Sabha voted on the landmark electoral reform package. With <strong>530 MPs participating</strong> (529 valid Ayes/Noes plus 1 abstention) and <strong>353 votes required</strong> to pass the two-thirds threshold, the legislation secured <strong>363 "Ayes"</strong> against <strong>166 "Noes"</strong> and <strong>1 abstention</strong>—passing by a decisive 10-vote margin above the constitutional bar.
                     </p>
                 </section>
 
                 <!-- Section 1: Vote Breakdown -->
                 <section id="vote-breakdown" class="mb-5">
-                    <h2 class="fw-bold mb-3 fs-2 text-dark">1. Today's Lok Sabha Vote: 316 Yes Out of 465 Votes</h2>
+                    <h2 class="fw-bold mb-3 fs-2 text-dark">1. Today's Lok Sabha Vote: 363 Ayes vs. 166 Noes (1 Abstain)</h2>
                     <p>
                         Every major search trend today revolves around the exact division numbers from the Lower House. Here is the complete breakdown of the vote tally:
                     </p>
@@ -89,29 +89,29 @@
                         <div class="col-6 col-md-3">
                             <div class="p-3 rounded-4 bg-light border shadow-sm h-100">
                                 <span class="badge bg-primary-subtle text-primary mb-2">Total Cast</span>
-                                <div class="display-6 fw-bold text-dark">465</div>
-                                <small class="text-secondary">MPs Participated</small>
+                                <div class="display-6 fw-bold text-dark">530</div>
+                                <small class="text-secondary">529 Ayes/Noes + 1 Abstain</small>
                             </div>
                         </div>
                         <div class="col-6 col-md-3">
                             <div class="p-3 rounded-4 bg-light border shadow-sm h-100">
                                 <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Required</span>
-                                <div class="display-6 fw-bold text-dark">310</div>
+                                <div class="display-6 fw-bold text-dark">353</div>
                                 <small class="text-secondary">2/3 Threshold Needed</small>
                             </div>
                         </div>
                         <div class="col-6 col-md-3">
                             <div class="p-3 rounded-4 bg-success-subtle border border-success-subtle shadow-sm h-100">
                                 <span class="badge bg-success mb-2">Passed</span>
-                                <div class="display-6 fw-bold text-success">316</div>
-                                <small class="text-success-emphasis fw-semibold">Yes ("Ayes")</small>
+                                <div class="display-6 fw-bold text-success">363</div>
+                                <small class="text-success-emphasis fw-semibold">Ayes (In Favour)</small>
                             </div>
                         </div>
                         <div class="col-6 col-md-3">
                             <div class="p-3 rounded-4 bg-danger-subtle border border-danger-subtle shadow-sm h-100">
                                 <span class="badge bg-danger mb-2">Opposed</span>
-                                <div class="display-6 fw-bold text-danger">148</div>
-                                <small class="text-danger-emphasis">No ("Noes") + 1 Abstain</small>
+                                <div class="display-6 fw-bold text-danger">166</div>
+                                <small class="text-danger-emphasis">Noes (+ 1 Abstain)</small>
                             </div>
                         </div>
                     </div>
@@ -127,51 +127,51 @@
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td><strong>Total Votes Cast (Present &amp; Voting)</strong></td>
-                                    <td><strong>465</strong></td>
-                                    <td>Full participating count during the Lok Sabha division</td>
+                                    <td><strong>Total MPs Participating</strong></td>
+                                    <td><strong>530</strong></td>
+                                    <td>363 Ayes + 166 Noes + 1 Abstention (529 valid Ayes/Noes)</td>
                                 </tr>
                                 <tr>
                                     <td><strong>Threshold Needed (2/3rds)</strong></td>
-                                    <td><strong>310</strong></td>
-                                    <td><code>465 &times; 2 &divide; 3 = 310</code> minimum affirmative votes</td>
+                                    <td><strong>353</strong></td>
+                                    <td><code>529 &times; 2 &divide; 3 = 352.67 &rarr; 353</code> minimum affirmative votes</td>
                                 </tr>
                                 <tr class="table-success">
-                                    <td><strong>Yes ("Ayes")</strong></td>
-                                    <td><strong>316</strong></td>
-                                    <td>67.96% of votes cast — <strong>Passed (+6 over threshold)</strong></td>
+                                    <td><strong>Ayes (In Favour)</strong></td>
+                                    <td><strong>363</strong></td>
+                                    <td>68.62% of Ayes/Noes (68.49% of 530) — <strong>Passed (+10 over threshold)</strong></td>
                                 </tr>
                                 <tr>
-                                    <td><strong>No ("Noes")</strong></td>
-                                    <td><strong>148</strong></td>
-                                    <td>31.83% of votes cast</td>
+                                    <td><strong>Noes (Against)</strong></td>
+                                    <td><strong>166</strong></td>
+                                    <td>31.38% of Ayes/Noes (31.32% of 530)</td>
                                 </tr>
                                 <tr>
                                     <td><strong>Abstentions</strong></td>
                                     <td><strong>1</strong></td>
-                                    <td>0.21% of votes cast</td>
+                                    <td>0.19% of 530 participating MPs</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </section>
 
-                <!-- Section 2: Why 310 Votes Were Needed -->
-                <section id="why-310-needed" class="mb-5">
-                    <h2 class="fw-bold mb-3 fs-2 text-dark">2. Why 310 Votes Were Needed (The Special Majority Math)</h2>
+                <!-- Section 2: Why 353 Votes Were Needed -->
+                <section id="why-353-needed" class="mb-5">
+                    <h2 class="fw-bold mb-3 fs-2 text-dark">2. Why 353 Votes Were Needed (The Special Majority Math)</h2>
                     <p>
                         Unlike ordinary legislation that passes with a simple 50%+1 majority of members present and voting, constitutional amendments in India fall under <strong>Article 368</strong>, which sets a much higher bar—a <strong>special majority</strong>:
                     </p>
                     <ul class="lh-lg">
                         <li><strong>Condition 1 — Majority of Total Membership:</strong> The bill must receive support from more than 50% of the total strength of the House (over 270 votes in the current effective Lok Sabha strength).</li>
-                        <li><strong>Condition 2 — Two-Thirds of Members Present &amp; Voting:</strong> At least two-thirds of the MPs participating in the vote must vote "Yes."</li>
+                        <li><strong>Condition 2 — Two-Thirds of Members Present &amp; Voting:</strong> At least two-thirds of the MPs voting Ayes or Noes must vote in favour.</li>
                     </ul>
                     <div class="p-4 my-4 rounded-4 bg-primary-subtle border-start border-primary border-4">
                         <p class="fs-5 fw-bold text-primary mb-1">
-                            465 &times; (2 / 3) = 310 votes required
+                            529 &times; (2 / 3) = 352.67 &rarr; 353 votes required
                         </p>
                         <p class="small text-secondary mb-0">
-                            With <strong>316 Yes votes</strong>, the government cleared both constitutional conditions—exceeding the majority of total House strength and beating the 310 two-thirds floor threshold by 6 votes.
+                            With <strong>363 Ayes</strong> against <strong>166 Noes</strong> and <strong>1 abstention</strong>, the government cleared both constitutional conditions—exceeding the majority of total House strength and beating the two-thirds requirement by 10 votes (and even clearing 354 if the 1 abstention is counted in the denominator).
                         </p>
                     </div>
                 </section>
@@ -234,7 +234,7 @@
                 <section id="debate-perspectives" class="mb-5">
                     <h2 class="fw-bold mb-3 fs-2 text-dark">5. Why It's Trending: Key Arguments For &amp; Against</h2>
                     <p>
-                        With 316 Ayes against 148 Noes, the bill generated fierce debate across political lines, making "delimitation bill" one of the most searched topics of the day:
+                        With 363 Ayes against 166 Noes (and 1 abstention), the bill generated fierce debate across political lines, making "delimitation bill" one of the most searched topics of the day:
                     </p>
 
                     <div class="row g-3 my-4">
@@ -265,7 +265,7 @@
                 <section id="what-happens-next" class="mb-5">
                     <h2 class="fw-bold mb-3 fs-2 text-dark">6. What Happens Next? The Road to Law Under Article 368</h2>
                     <p>
-                        Clearing the Lok Sabha with 316 votes is a decisive milestone, but a constitutional amendment altering state representation does not become law overnight. Here is the remaining legislative roadmap:
+                        Clearing the Lok Sabha with 363 votes is a decisive milestone, but a constitutional amendment altering state representation does not become law overnight. Here is the remaining legislative roadmap:
                     </p>
 
                     <div class="p-4 rounded-4 bg-light border my-4">
@@ -274,7 +274,7 @@
                                 <div class="p-3 bg-white rounded-3 border border-success shadow-sm h-100">
                                     <span class="badge bg-success mb-2">Step 1: Done</span>
                                     <strong class="d-block mb-1 text-dark">Lok Sabha Vote</strong>
-                                    Passed with 316 / 465 votes (310 needed)
+                                    Passed with 363 Ayes vs. 166 Noes (1 abstain)
                                 </div>
                             </div>
                             <div class="col-md-3 col-6">
@@ -314,7 +314,7 @@
                             </h2>
                             <div id="faqC1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-secondary small">
-                                    Yes. In the December 1, 2026 Lok Sabha division vote, 465 MPs cast their votes. With 310 affirmative votes required to meet the two-thirds threshold of members present and voting, the bill secured 316 "Yes" votes (148 "No" votes and 1 abstention), clearing the Lok Sabha stage.
+                                    Yes. In the December 1, 2026 Lok Sabha division vote, 530 MPs participated (529 valid Ayes/Noes plus 1 abstention). The bill secured 363 Ayes against 166 Noes and 1 abstention, comfortably clearing the 353-vote two-thirds special majority threshold.
                                 </div>
                             </div>
                         </div>
@@ -322,12 +322,12 @@
                         <div class="accordion-item border rounded-3 mb-2">
                             <h2 class="accordion-header" id="faqH2">
                                 <button class="accordion-button fw-semibold text-dark collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC2">
-                                    Why were 310 votes needed out of 465?
+                                    Why were 353 votes needed to pass the vote?
                                 </button>
                             </h2>
                             <div id="faqC2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                                 <div class="accordion-body text-secondary small">
-                                    Under Article 368 of the Indian Constitution, a constitutional amendment bill requires a special majority: a majority of the total membership of the House plus at least two-thirds of the members present and voting. Two-thirds of 465 voting MPs equals exactly 310 votes, and 316 Yes votes exceeded that threshold by 6 votes.
+                                    Under Article 368 of the Indian Constitution, a constitutional amendment bill requires a special majority: a majority of the total membership of the House plus at least two-thirds of the members present and voting. With 529 members voting Ayes or Noes (excluding the 1 abstention), two-thirds equals 353 votes—and 363 Ayes cleared that bar by 10 votes.
                                 </div>
                             </div>
                         </div>
@@ -377,7 +377,7 @@
                 <section class="mb-5">
                     <h2 class="fw-bold mb-3 fs-2 text-dark">Conclusion</h2>
                     <p>
-                        With <strong>316 "Yes" votes out of 465</strong> against a <strong>310-vote requirement</strong>, the Delimitation Bill 2026 package has cleared its crucial first parliamentary test in the Lok Sabha. Whether you follow the story for its impact on the 33% women's reservation quota, the proposed jump to an 850-seat Parliament, or the federal freeze until 2051, all eyes now shift to the Rajya Sabha and state legislatures in the weeks ahead.
+                        With <strong>363 Ayes</strong> against <strong>166 Noes</strong> and <strong>1 abstention</strong> (530 MPs participating), the Delimitation Bill 2026 package has cleared its crucial first parliamentary test in the Lok Sabha. Whether you follow the story for its impact on the 33% women's reservation quota, the proposed jump to an 850-seat Parliament, or the federal freeze until 2051, all eyes now shift to the Rajya Sabha and state legislatures in the weeks ahead.
                     </p>
                 </section>
 

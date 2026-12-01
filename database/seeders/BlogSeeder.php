@@ -12,9 +12,9 @@ class BlogSeeder extends Seeder
         $posts = [
             [
                 'page_name' => 'blog/delimitation-bill-2026-lok-sabha-vote-explained',
-                'meta_title' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained | Toolzy',
-                'meta_description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 316 Yes out of 465 votes (310 needed), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
-                'meta_keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 316 yes 465 votes 310 needed, constitution 132nd amendment bill 2026, delimitation second bill 2026, 850 seats lok sabha, women reservation delimitation, article 368 special majority',
+                'meta_title' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 363 Ayes vs. 166 Noes Explained | Toolzy',
+                'meta_description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 363 Ayes, 166 Noes, and 1 abstention (530 total), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
+                'meta_keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 363 ayes 166 noes 1 abstain, constitution 132nd amendment bill 2026, delimitation second bill 2026, 850 seats lok sabha, women reservation delimitation, article 368 special majority',
                 'json_ld' => json_encode([
                     '@context' => 'https://schema.org',
                     '@graph' => [
@@ -22,12 +22,12 @@ class BlogSeeder extends Seeder
                             '@type' => 'BlogPosting',
                             '@id' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
                             'url' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
-                            'headline' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained',
-                            'description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 316 Yes out of 465 votes (310 needed), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
+                            'headline' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 363 Ayes vs. 166 Noes Explained',
+                            'description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 363 Ayes, 166 Noes, and 1 abstention (530 total), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
                             'datePublished' => '2026-12-01',
                             'dateModified' => '2026-12-01',
                             'inLanguage' => 'en',
-                            'keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 316 yes 465 votes, constitution 132nd amendment bill 2026, delimitation second bill 2026',
+                            'keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 363 ayes 166 noes 1 abstain, constitution 132nd amendment bill 2026, delimitation second bill 2026',
                             'articleSection' => 'Miscellaneous',
                             'mainEntityOfPage' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
                             'author' => [
@@ -60,7 +60,7 @@ class BlogSeeder extends Seeder
                                 [
                                     '@type' => 'ListItem',
                                     'position' => 3,
-                                    'name' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained',
+                                    'name' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 363 Ayes vs. 166 Noes Explained',
                                     'item' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained')
                                 ]
                             ]
@@ -73,15 +73,15 @@ class BlogSeeder extends Seeder
                                     'name' => 'Did the Delimitation Bill 2026 pass in the Lok Sabha?',
                                     'acceptedAnswer' => [
                                         '@type' => 'Answer',
-                                        'text' => 'Yes. In the December 1, 2026 Lok Sabha division vote, 465 MPs cast their votes. With 310 affirmative votes required to meet the two-thirds threshold of members present and voting, the bill secured 316 Yes votes (148 No votes and 1 abstention), clearing the Lok Sabha stage.'
+                                        'text' => 'Yes. In the December 1, 2026 Lok Sabha division vote, 530 MPs participated (529 valid Ayes/Noes plus 1 abstention). The bill secured 363 Ayes against 166 Noes and 1 abstention, comfortably clearing the 353-vote two-thirds special majority threshold.'
                                     ]
                                 ],
                                 [
                                     '@type' => 'Question',
-                                    'name' => 'Why were 310 votes needed out of 465?',
+                                    'name' => 'Why were 353 votes needed to pass the vote?',
                                     'acceptedAnswer' => [
                                         '@type' => 'Answer',
-                                        'text' => 'Under Article 368 of the Indian Constitution, a constitutional amendment bill requires a special majority: a majority of the total membership of the House plus at least two-thirds of the members present and voting. Two-thirds of 465 voting MPs equals exactly 310 votes, and 316 Yes votes exceeded that threshold by 6 votes.'
+                                        'text' => 'Under Article 368 of the Indian Constitution, a constitutional amendment bill requires a special majority: a majority of the total membership of the House plus at least two-thirds of the members present and voting. With 529 members voting Ayes or Noes (excluding the 1 abstention), two-thirds equals 353 votes—and 363 Ayes cleared that bar by 10 votes.'
                                     ]
                                 ],
                                 [

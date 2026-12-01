@@ -22,11 +22,11 @@
                     </div>
                     <h2 class="card-title h5 fw-bold mb-3">
                         <a href="{{ url('/blog/delimitation-bill-2026-lok-sabha-vote-explained') }}" class="text-dark text-decoration-none hover-link">
-                            Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained
+                            Delimitation Bill 2026 Passes Lok Sabha Vote: 363 Ayes vs. 166 Noes Explained
                         </a>
                     </h2>
                     <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
-                        How the Delimitation &amp; Women's Reservation package cleared the 310-vote threshold with 316 Ayes out of 465 votes, what the 850-seat plan means, and what comes next.
+                        How the Delimitation &amp; Women's Reservation package passed the Lok Sabha with 363 Ayes, 166 Noes, and 1 abstention, what the 850-seat plan means, and what comes next.
                     </p>
                     <div class="pt-3 border-top d-flex align-items-center justify-content-between">
                         <div class="d-flex align-items-center">
