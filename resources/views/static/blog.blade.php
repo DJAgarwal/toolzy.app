@@ -12,6 +12,37 @@
 
     <!-- Articles Grid -->
     <div class="row g-4">
+        <!-- Delimitation Bill 2026 Lok Sabha Vote (Newest) -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">
+                <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> Dec 01, 2026</small>
+                        <span class="badge bg-secondary-subtle text-secondary rounded-pill px-2.5 py-1 small">Miscellaneous</span>
+                    </div>
+                    <h2 class="card-title h5 fw-bold mb-3">
+                        <a href="{{ url('/blog/delimitation-bill-2026-lok-sabha-vote-explained') }}" class="text-dark text-decoration-none hover-link">
+                            Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained
+                        </a>
+                    </h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1 small leading-relaxed">
+                        How the Delimitation &amp; Women's Reservation package cleared the 310-vote threshold with 316 Ayes out of 465 votes, what the 850-seat plan means, and what comes next.
+                    </p>
+                    <div class="pt-3 border-top d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-2 fw-bold" style="width: 30px; height: 30px; font-size: 13px;">
+                                T
+                            </div>
+                            <span class="small text-muted font-weight-medium">Toolzy Team</span>
+                        </div>
+                        <a href="{{ url('/blog/delimitation-bill-2026-lok-sabha-vote-explained') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            Read Article <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- What Is MCP (Model Context Protocol)? -->
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden transition hover-shadow">

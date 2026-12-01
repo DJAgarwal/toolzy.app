@@ -11,6 +11,109 @@ class BlogSeeder extends Seeder
     {
         $posts = [
             [
+                'page_name' => 'blog/delimitation-bill-2026-lok-sabha-vote-explained',
+                'meta_title' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained | Toolzy',
+                'meta_description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 316 Yes out of 465 votes (310 needed), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
+                'meta_keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 316 yes 465 votes 310 needed, constitution 132nd amendment bill 2026, delimitation second bill 2026, 850 seats lok sabha, women reservation delimitation, article 368 special majority',
+                'json_ld' => json_encode([
+                    '@context' => 'https://schema.org',
+                    '@graph' => [
+                        [
+                            '@type' => 'BlogPosting',
+                            '@id' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
+                            'url' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
+                            'headline' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained',
+                            'description' => 'Read the full breakdown of today\'s trending Delimitation Bill 2026 Lok Sabha vote: 316 Yes out of 465 votes (310 needed), 850-seat expansion, 2051 freeze, 33% women\'s quota, and next steps.',
+                            'datePublished' => '2026-12-01',
+                            'dateModified' => '2026-12-01',
+                            'inLanguage' => 'en',
+                            'keywords' => 'delimitation bill 2026, delimitation bill lok sabha vote, 316 yes 465 votes, constitution 132nd amendment bill 2026, delimitation second bill 2026',
+                            'articleSection' => 'Miscellaneous',
+                            'mainEntityOfPage' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained'),
+                            'author' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy Team',
+                                'url' => url('/')
+                            ],
+                            'publisher' => [
+                                '@type' => 'Organization',
+                                'name' => 'Toolzy',
+                                'url' => url('/'),
+                                'logo' => url('/images/logo.webp')
+                            ]
+                        ],
+                        [
+                            '@type' => 'BreadcrumbList',
+                            'itemListElement' => [
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 1,
+                                    'name' => 'Home',
+                                    'item' => url('/')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 2,
+                                    'name' => 'Blog',
+                                    'item' => url('/blog')
+                                ],
+                                [
+                                    '@type' => 'ListItem',
+                                    'position' => 3,
+                                    'name' => 'Delimitation Bill 2026 Passes Lok Sabha Vote: 316 Yes Out of 465 Votes Explained',
+                                    'item' => url('/blog/delimitation-bill-2026-lok-sabha-vote-explained')
+                                ]
+                            ]
+                        ],
+                        [
+                            '@type' => 'FAQPage',
+                            'mainEntity' => [
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Did the Delimitation Bill 2026 pass in the Lok Sabha?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Yes. In the December 1, 2026 Lok Sabha division vote, 465 MPs cast their votes. With 310 affirmative votes required to meet the two-thirds threshold of members present and voting, the bill secured 316 Yes votes (148 No votes and 1 abstention), clearing the Lok Sabha stage.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Why were 310 votes needed out of 465?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Under Article 368 of the Indian Constitution, a constitutional amendment bill requires a special majority: a majority of the total membership of the House plus at least two-thirds of the members present and voting. Two-thirds of 465 voting MPs equals exactly 310 votes, and 316 Yes votes exceeded that threshold by 6 votes.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'How many seats will the Lok Sabha have under the new bill?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'The Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill, 2026 propose a uniform 50% expansion of seats, raising the maximum ceiling of the Lok Sabha from 550 to 850 seats (up to 815 from States and 35 from Union Territories), while lifting the State Assembly ceiling from 500 to 650 seats.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Will southern or low-population-growth states lose seats?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'No. Under the 2026 legislative package, every State and Union Territory receives a uniform 50% increase in seats, and the inter-state proportional allocation based on the 1971 Census is frozen until 2051—preserving each state\'s relative share of representation.'
+                                    ]
+                                ],
+                                [
+                                    '@type' => 'Question',
+                                    'name' => 'Is the Delimitation Bill already law after the Lok Sabha vote?',
+                                    'acceptedAnswer' => [
+                                        '@type' => 'Answer',
+                                        'text' => 'Not yet. After passing the Lok Sabha, the constitutional amendment must pass the Rajya Sabha by a special majority and then be ratified by at least half of India\'s State Legislative Assemblies under Article 368 before receiving Presidential assent.'
+                                    ]
+                                ]
+                            ]
+                        ]
+                    ]
+                ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE),
+            ],
+            [
                 'page_name' => 'blog/ai-agents-explained-how-they-work',
                 'meta_title' => 'AI Agents Explained: How They Work and How to Build Your First Agent | Toolzy',
                 'meta_description' => 'Discover what AI agents are, how agentic loops work, key components (LLMs, tools, memory), top frameworks (LangGraph, CrewAI), and build a Python research agent.',
