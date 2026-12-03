@@ -39,10 +39,10 @@ class Cors
             "default-src 'self' https://cloudflareinsights.com; " .
             "script-src 'self' https://cdnjs.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com 'nonce-{$nonce}' 'strict-dynamic' 'unsafe-inline' 'wasm-unsafe-eval' 'unsafe-eval'; " .
             "script-src-attr 'unsafe-inline'; " .
-            "style-src 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; " .
-            "style-src-elem 'self' https://cdnjs.cloudflare.com 'unsafe-inline'; " .
+            "style-src 'self' https://cdnjs.cloudflare.com https://fonts.googleapis.com 'unsafe-inline'; " .
+            "style-src-elem 'self' https://cdnjs.cloudflare.com https://fonts.googleapis.com 'unsafe-inline'; " .
             "style-src-attr 'unsafe-inline'; " .
-            "font-src 'self' https://cdnjs.cloudflare.com data:; " .
+            "font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; " .
             "worker-src 'self' blob:; " .
             "connect-src 'self' http: https: ws: wss: https://www.google-analytics.com https://cloudflareinsights.com https://www.google.com; " .
             "img-src 'self' https://www.google-analytics.com https://*.cdninstagram.com https://*.fbcdn.net https://*.instagram.com https://*.rapidcdn.app https://rapidcdn.app https://*.snapinst.app https://snapinst.app https://*.snapsave.app https://snapsave.app https://*.fastdl.app https://fastdl.app cdninstagram.com fbcdn.net instagram.com data: blob:; " .
